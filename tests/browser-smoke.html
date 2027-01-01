@@ -1,0 +1,16 @@
+<!doctype html><html lang="en"><meta charset="utf-8"><title>IndexedDB smoke test</title><h1>IndexedDB smoke test</h1><pre id="result">Running…</pre><script type="module">
+import {openDatabase,createStorage} from '../js/storage.js';
+import {newCourse} from '../js/course-manager.js';
+import {parseBank} from '../js/json-validator.js';
+import {createSession,choose} from '../js/quiz-engine.js';
+const out=document.getElementById('result');let store,id;
+try {
+ const bank=parseBank(await (await fetch('../examples/template.json')).text());
+ const record=newCourse(bank);id=record.id;store=createStorage(await openDatabase());await store.put(record);
+ record.session=createSession(record.bank.questions,{count:1});choose(record.session,1,2);await store.put(record);store.close();
+ store=createStorage(await openDatabase());const restored=(await store.list()).find(x=>x.id===id);
+ if(!restored||restored.session.answers[1]!==2)throw Error('Persistence mismatch');
+ await store.remove(id);if((await store.list()).some(x=>x.id===id))throw Error('Delete failed');id=null;
+ out.textContent='PASS: IndexedDB create, update, reload, delete.';
+} catch(e){out.textContent='FAIL: '+e.message}finally{if(store&&id)try{await store.remove(id)}catch{}if(store)store.close()}
+</script></html>

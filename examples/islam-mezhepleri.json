@@ -1,0 +1,1809 @@
+{
+  "schemaVersion": 1,
+  "course": {
+    "name": "İslam Mezhepleri",
+    "language": "tr"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "easy",
+      "question": "On iki İmamcı Şiilik hangi adla da anılır?",
+      "options": [
+        "Karmatîlik",
+        "Vehhabilik",
+        "Zeydiyye",
+        "İmamiyye"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kitap, Ca‘feriyye ve İsnâ Aşeriyye adlarını da aynı mezhep için kullanır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "91"
+      }
+    },
+    {
+      "id": 2,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "easy",
+      "question": "İmamiyye'nin kabul ettiği imamlar zincirinin ilk halkası kimdir?",
+      "options": [
+        "Muhammed el-Bâkır",
+        "Hasan el-Askerî",
+        "Ca‘fer es-Sâdık",
+        "Hz. Ali"
+      ],
+      "correctIndex": 3,
+      "explanation": "İmamiyye'nin kabulünde imamet Hz. Ali ile başlar; Hasan ve Hüseyin ile devam eder.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "91"
+      }
+    },
+    {
+      "id": 3,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Ca‘fer es-Sâdık'ın ilim halkasında farklı eğilimlerden kişilerin bulunması neyi gösterir?",
+      "options": [
+        "Bütün öğrencilerin On iki İmamcı olduğunu",
+        "İlim halkasının tek bir mezhebi temsil etmediğini",
+        "İmametin o dönemde sona erdiğini",
+        "Herkesin aynı kelâmî görüşte olduğunu"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metin farklı mezhebi eğilimlere sahip öğrencilerden söz eder; aynı hocadan ders almak aynı imamet nazariyesini benimsemek anlamına gelmez.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "92"
+      }
+    },
+    {
+      "id": 4,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Ca‘fer es-Sâdık'ın ardından imamet konusunda yaşanan krizin başlıca nedeni neydi?",
+      "options": [
+        "Büveyhilerin Bağdat'ı alması",
+        "Ali er-Rızâ'nın veliahtlıktan ayrılması",
+        "En büyük oğul İsmail'in babasından önce ölmesi",
+        "Son sefirin ölümünden sonra vekil atanması"
+      ],
+      "correctIndex": 2,
+      "explanation": "En büyük oğlun imam olması beklentisi İsmail'in erken ölümüyle sarsılmış, farklı adaylar etrafında gruplar oluşmuştur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "93"
+      }
+    },
+    {
+      "id": 5,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "hard",
+      "question": "Abdullah el-Eftah'tan Musa el-Kâzım'a yöneliş, kitabın tarihsel değerlendirmesinde hangi görüşü destekler?",
+      "options": [
+        "Veraset konusunda herkesçe bilinen kesin bir vasiyetin bulunmadığı görüşünü",
+        "İmamet tartışmasının hiç yaşanmadığını",
+        "Kat‘iyye'nin gaybeti reddettiğini",
+        "On iki imam listesinin herkesçe bilindiğini"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kaynak, bazı öncülerin imam arayışı ve adayları sınamasını açık bir vasiyetin bilinmediğine işaret olarak yorumlar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "94"
+      }
+    },
+    {
+      "id": 6,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "easy",
+      "question": "Nas ve tayin düşüncesinin erken savunucusu olarak kim öne çıkar?",
+      "options": [
+        "Muhakkık Hillî",
+        "Molla Sadra",
+        "Şah İsmail",
+        "Hişâm b. Hakem"
+      ],
+      "correctIndex": 3,
+      "explanation": "Metin, Hişâm b. Hakem'i imamın Allah tarafından belirlenmesi fikrinin erken temsilcisi olarak sunar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "95"
+      }
+    },
+    {
+      "id": 7,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "hard",
+      "question": "Hişâm b. Hakem'in rehber olmaksızın yükümlülük verilmesini adaletle bağdaşmaz görmesi hangi sonuca yöneliktir?",
+      "options": [
+        "Ahbârîliğin ortaya çıkışına",
+        "İmam sayısının sınırsızlığına",
+        "İmametin aklî gerekliliğine",
+        "Vekillerin tamamen kaldırılmasına"
+      ],
+      "correctIndex": 2,
+      "explanation": "Hişâm, rehber olmadan dinî görevlerin doğru yerine getirilemeyeceği düşüncesini Allah'ın adaletiyle ilişkilendirir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "96"
+      }
+    },
+    {
+      "id": 8,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Hişâm b. Hakem imamın yanılmamasını neden zorunlu görür?",
+      "options": [
+        "İmamın bütün rivayetleri reddetmesi nedeniyle",
+        "İmamın hatasını düzeltecek vahiy almaması nedeniyle",
+        "İmamın peygamberden yeni bir şeriat alması nedeniyle",
+        "İmamın seçime girmesi nedeniyle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hişâm'a göre peygamberler vahiy ile uyarılabilirken imam için böyle bir mekanizma yoktur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "97"
+      }
+    },
+    {
+      "id": 9,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "easy",
+      "question": "Musa el-Kâzım'ın ölümünden sonra imameti Ali er-Rızâ'ya intikal ettiren grup hangisidir?",
+      "options": [
+        "Kat‘iyye",
+        "Dürzilik",
+        "Harbiyye",
+        "Vâkıfa"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kat‘iyye imametin Ali er-Rızâ ile devam ettiğini, Vâkıfa ise Musa el-Kâzım'da sona erdiğini savunmuştur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "98"
+      }
+    },
+    {
+      "id": 10,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "hard",
+      "question": "Muhammed el-Cevâd'ın küçük yaşta imam kabul edilmesi hangi tartışmayı özellikle gündeme getirdi?",
+      "options": [
+        "İran'daki seküler eğitim reformu",
+        "Mürcie'nin iman anlayışı",
+        "İmamın bilgisinin kaynağı ve semavî âlemle bağlantısı",
+        "Gadir-i Hum'un bayram olması"
+      ],
+      "correctIndex": 2,
+      "explanation": "Çocuk yaştaki imamın gerekli ilmî donanıma nasıl sahip olacağı sorunu, özel bilgi kaynakları tartışmasını belirginleştirmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "99"
+      }
+    },
+    {
+      "id": 11,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Hasan el-Askerî'nin ölümünün ardından yaşanan ihtilafın temel sebebi hangisidir?",
+      "options": [
+        "Safevilerin iktidara gelmesi",
+        "Bilinen bir evlat bırakmamış olması",
+        "İmametin Ali er-Rızâ'ya geçmesi",
+        "Kum hadisçilerinin içtihadı savunması"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap, görünür bir halef olmaması nedeniyle çok sayıda farklı görüşün ortaya çıktığını belirtir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "100"
+      }
+    },
+    {
+      "id": 12,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "easy",
+      "question": "Gaybet-i Suğrâ'yı Gaybet-i Kübrâ'dan ayıran temel kurumsal özellik nedir?",
+      "options": [
+        "İmamla iletişim için özel vekillerin bulunması",
+        "İmam sayısının yedi olması",
+        "İmametin seçimle belirlenmesi",
+        "İmametin tamamen reddedilmesi"
+      ],
+      "correctIndex": 0,
+      "explanation": "Küçük gaybette vekâlet kurumu vardır; büyük gaybette bu özel vekillik sona erer.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "108"
+      }
+    },
+    {
+      "id": 13,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Kum hadisçileriyle ilişkilendirilen dinî yaklaşım hangisidir?",
+      "options": [
+        "Usûlî gelenek",
+        "Tarihselci modernizm",
+        "Medrese gelenekçiliği",
+        "Ahbârî gelenek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kum hadisçileri imam rivayetlerini derlemeye ağırlık vermiş, akıl ve içtihada mesafeli yaklaşmıştır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "103"
+      }
+    },
+    {
+      "id": 14,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Usûlî düşüncenin kurumsallaşmasına siyasal destek sağlayan devlet hangisidir?",
+      "options": [
+        "Büveyhiler",
+        "Emeviler",
+        "Pehleviler",
+        "Fatımiler"
+      ],
+      "correctIndex": 0,
+      "explanation": "Büveyhilerin sağladığı ortamda Şiî kelâm ve fıkhı sistemleşmiş; içtihada önem veren Usûlî düşünce güçlenmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "104"
+      }
+    },
+    {
+      "id": 15,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "hard",
+      "question": "Moğollar dönemindeki niyâbet-i âmme fikrinin öncüsü kimdir?",
+      "options": [
+        "Şeyh Adî",
+        "Kuleynî",
+        "Hişâm b. Hakem",
+        "Muhakkık Hillî"
+      ],
+      "correctIndex": 3,
+      "explanation": "Muhakkık Hillî, büyük gaybette bazı imamet görevlerini ulemanın genel vekâletle yerine getirmesi fikrini ileri sürmüştür.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "105"
+      }
+    },
+    {
+      "id": 16,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "easy",
+      "question": "İran'da İmamiyye'nin yeniden iktidar desteği kazanarak yaygınlaştığı dönem hangisidir?",
+      "options": [
+        "Selçuklular",
+        "Safeviler",
+        "Pehleviler",
+        "Emeviler"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şah İsmail döneminde İran'da Safevi iktidarıyla İmamiyye devlet desteği kazanmıştır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "106"
+      }
+    },
+    {
+      "id": 17,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "medium",
+      "question": "Kaçarlar ve Pehleviler dönemlerinin ulema açısından temel farkı nedir?",
+      "options": [
+        "Pehleviler niyâbet-i âmmeyi ilk kez ortaya atmıştır.",
+        "Kaçarlarda ulemanın nüfuzu güçlüyken Pehleviler bunu sınırlamaya çalışmıştır.",
+        "Kaçarlar imamet nazariyesini terk etmiştir.",
+        "Her iki dönemde özel sefirlik kurulmuştur."
+      ],
+      "correctIndex": 1,
+      "explanation": "Özet, Kaçarlarda ulemanın toplumsal nüfuzunu ve Pehlevilerin bu nüfuzu kırma girişimlerini karşılaştırır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "109"
+      }
+    },
+    {
+      "id": 18,
+      "topic": "Ünite 8 · On iki İmamcı Şiilik",
+      "difficulty": "hard",
+      "question": "Velâyet-i Fakih görüşü genel naiplik düşüncesine hangi yeni boyutu eklemiştir?",
+      "options": [
+        "Ulemanın bütün dinî yetkilerinin kaldırılmasını",
+        "Özel sefirlerin yeniden atanmasını",
+        "İmamların sayısının artırılmasını",
+        "Siyasi yetkinin de tek bir fakih tarafından vekâleten kullanılabilmesini"
+      ],
+      "correctIndex": 3,
+      "explanation": "Humeyni'nin görüşü, beklenen imamın siyasi yetkilerinin de vekâleten kullanılabileceğini savunur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "107"
+      }
+    },
+    {
+      "id": 19,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "easy",
+      "question": "İmamiyye'nin beş inanç esasından mezhebi özellikle ayıran unsur hangisidir?",
+      "options": [
+        "Nübüvvet",
+        "Mead",
+        "Tevhid",
+        "İmamet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kitap imameti diğer inanç ve ilim alanlarını da etkileyen ayırıcı ilke olarak ele alır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "112"
+      }
+    },
+    {
+      "id": 20,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "medium",
+      "question": "Lütuf nazariyesinde imamın gerekli görülmesinin toplumsal gerekçesi nedir?",
+      "options": [
+        "İhtilafların kendiliğinden sona ermesi",
+        "Şeriatın yalnızca siyasetten ibaret olması",
+        "İnsanların yanılabilmesi ve adalet için rehbere ihtiyaç duyulması",
+        "İnsanların tümünün masum olması"
+      ],
+      "correctIndex": 2,
+      "explanation": "Nazariye insanın zaaflarından hareketle doğruya yönelme ve toplumsal adalet için masum imamı gerekli kabul eder.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "112"
+      }
+    },
+    {
+      "id": 21,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "medium",
+      "question": "İmamiyye ulemasının Kur'an'dan imamet delili çıkarırken başvurduğu temel yorum yöntemi hangisidir?",
+      "options": [
+        "Kıyas yasağı",
+        "Tevil",
+        "Silsile",
+        "Tenasüh"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap, ayetlerin imamet bağlamında yorumlanmasını tevil yöntemiyle ilişkilendirir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "114"
+      }
+    },
+    {
+      "id": 22,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "easy",
+      "question": "İmamiyye'nin yorumunda Hz. Ali'nin rükû sırasında yüzük vermesiyle ilişkilendirilen ayet hangisidir?",
+      "options": [
+        "Tathir ayeti",
+        "Ulû'l-erhâm ayeti",
+        "Mübahele ayeti",
+        "Velayet ayeti"
+      ],
+      "correctIndex": 3,
+      "explanation": "Mâide 5/55 olarak belirtilen velayet ayeti, bu rivayetle Hz. Ali'nin imametine delil sayılır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "114"
+      }
+    },
+    {
+      "id": 23,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "easy",
+      "question": "Mübahele ayetindeki kadınlar ifadesi İmamiyye yorumunda kimi işaret eder?",
+      "options": [
+        "Hz. Fatıma",
+        "Hz. Aişe",
+        "Hz. Meryem",
+        "Hz. Hatice"
+      ],
+      "correctIndex": 0,
+      "explanation": "İlgili yorumda kadınlar Fatıma'ya, oğullar Hasan ve Hüseyin'e, kendilerimiz ise Ali'ye karşılık gelir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "115"
+      }
+    },
+    {
+      "id": 24,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "medium",
+      "question": "Tathir ayeti İmamiyye'nin hangi imamet niteliğine delil olarak yorumlanır?",
+      "options": [
+        "Siyasi veliahtlık",
+        "Genel naiplik",
+        "Tenasüh",
+        "Masumiyet"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ehl-i Beyt'in kirden arındırılması ifadesi masumiyet iddiasıyla ilişkilendirilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "115"
+      }
+    },
+    {
+      "id": 25,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "easy",
+      "question": "Hz. Ali'nin konumunun Harun'un Musa'ya konumuna benzetildiği rivayet hangisidir?",
+      "options": [
+        "Sancak",
+        "Muâhât",
+        "Tâir",
+        "Menzile"
+      ],
+      "correctIndex": 3,
+      "explanation": "Menzile rivayeti, İmamiyye tarafından Hz. Ali'nin imametine delil olarak yorumlanır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "116"
+      }
+    },
+    {
+      "id": 26,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "medium",
+      "question": "İmamiyye'nin Hz. Ali'nin mevla oluşunun ilanıyla ilişkilendirdiği rivayet hangisidir?",
+      "options": [
+        "Gadir-i Hum",
+        "Kırtas",
+        "Tâir",
+        "Muâhât"
+      ],
+      "correctIndex": 0,
+      "explanation": "Gadir-i Hum rivayeti İmamiyye tarafından imametin ilanı olarak değerlendirilir; farklı yorumları da vardır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "116"
+      }
+    },
+    {
+      "id": 27,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "hard",
+      "question": "Şerif Murtazâ'nın Gadir-i Hum rivayetine yaklaşımı hangisidir?",
+      "options": [
+        "Rivayeti açık değil, ancak gizli nas olarak değerlendirmesi",
+        "Rivayetin yalnızca tenasühle ilgili olduğunu savunması",
+        "Rivayeti tartışmasız açık nas sayması",
+        "Rivayeti imametin bütün delilleri yerine koyması"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kitaba göre Murtazâ rivayetle ilgili sorunları belirtip onu nass-ı hafî sayar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "117"
+      }
+    },
+    {
+      "id": 28,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "medium",
+      "question": "Bazı İmamî kaynaklarda Hz. Peygamber'den kalan emanetlere hangi işlev yüklenir?",
+      "options": [
+        "İmametin alameti olma",
+        "Siyasi seçim usulünü belirleme",
+        "Zekât miktarını değiştirme",
+        "İmamet makamını sona erdirme"
+      ],
+      "correctIndex": 0,
+      "explanation": "Peygamber'e nispet edilen kutsal emanetler, imamet iddiasının işaretleri arasında sayılır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "117"
+      }
+    },
+    {
+      "id": 29,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "easy",
+      "question": "İmamet tasavvurundaki üstünlük niteliği hangi kavramla ifade edilir?",
+      "options": [
+        "Efdaliyet",
+        "Tevessül",
+        "Takammus",
+        "Gaybet"
+      ],
+      "correctIndex": 0,
+      "explanation": "Efdaliyet, imamın diğer insanlardan daha üstün nitelikleri haiz olması düşüncesidir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "118"
+      }
+    },
+    {
+      "id": 30,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "hard",
+      "question": "Hişâm b. Hakem'den sonraki masumiyet anlayışında hangi değişiklik görülür?",
+      "options": [
+        "İmamın bilgisinin değersiz görülmesi",
+        "Peygamberlerin de masum kabul edilmesi",
+        "İmamların seçimle belirlenmesi",
+        "İmamların masumiyetinin terk edilmesi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Hişâm imamın ismetini zorunlu görürken sonraki İmamî alimler peygamberlerin de ismetini benimsemiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "119"
+      }
+    },
+    {
+      "id": 31,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "medium",
+      "question": "İmamlara intikal ettiğine inanılan yazılı özel ilim kaynakları hangi gruptadır?",
+      "options": [
+        "Câmia, Cefr, Mushaf-ı Fâtıma",
+        "Kitâbü't-Tevhid, Tefsîru'l-Fâtiha, Keşfü'ş-Şübuhât",
+        "Mushaf-ı Reş, Kitâbü'l-Cilve, Şerefnâme",
+        "el-Urvetü'l-Vüskâ, Menâr, Sırât-ı Müstakîm"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metin ilk üç eseri naklî özel ilim kaynakları olarak ayrı ayrı tanıtır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "120"
+      }
+    },
+    {
+      "id": 32,
+      "topic": "Ünite 9 · İmametin Dayanakları ve Unsurları",
+      "difficulty": "hard",
+      "question": "İmamın ilminin kapsamı tarihsel olarak nasıl değişmiştir?",
+      "options": [
+        "İmamın ilmi tamamen reddedilmiştir.",
+        "İmamın bilgisi yalnızca siyasi tarih ile sınırlanmıştır.",
+        "Kur'an, sünnet ve ahkâm bilgisi vurgusundan her şeyi bilme iddiasına genişlemiştir.",
+        "Gayb bilgisi anlayışından yalnızca fıkıh bilgisine daralmıştır."
+      ],
+      "correctIndex": 2,
+      "explanation": "Kitap, Hişâm'ın sınırlı zorunlu ilim anlayışından özellikle Ahbârî rivayetlerde çok daha geniş bir bilgi anlayışına geçildiğini belirtir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "121"
+      }
+    },
+    {
+      "id": 33,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "easy",
+      "question": "Batınî anlayışın bilgiye yaklaşımı ağırlıklı olarak hangi anlayışla ilişkilendirilir?",
+      "options": [
+        "Fıkhî kıyas",
+        "Siyasal ıslahatçılık",
+        "Sezgici-mistik anlayış",
+        "Tecrübî anlayış"
+      ],
+      "correctIndex": 2,
+      "explanation": "Batınî anlayışta seçilmiş kişilere özel ilim ve sezgi yoluyla bilgi atfedilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "125"
+      }
+    },
+    {
+      "id": 34,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "easy",
+      "question": "Bâtınîlik terimi özel anlamda hangi mezhep için kullanılır?",
+      "options": [
+        "İsmaililik",
+        "Mürcie",
+        "Vehhabilik",
+        "Hanefilik"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kitap özel kullanımda İsmaililiği, genel kullanımda daha geniş bir yapılanmalar grubunu ifade eder.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "125"
+      }
+    },
+    {
+      "id": 35,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "medium",
+      "question": "Kitapta Bâtınî karakterli yapıların ortak özellikleri değerlendirilirken hangi hususa dikkat çekilir?",
+      "options": [
+        "Tüm inançlarda homojen olmadıkları",
+        "Bütününde geçişken sosyal sınıflar olduğu",
+        "Hepsinin tek bir siyasi otoriteye bağlı olduğu",
+        "Tümünün aynı ibadetlere sahip olduğu"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ünite bu yapıların ortak eğilimlere rağmen kendi aralarında farklılık gösterdiğini vurgular.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "126"
+      }
+    },
+    {
+      "id": 36,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "hard",
+      "question": "Panteizm ile vahdet-i vücud arasındaki kitapta belirtilen fark nedir?",
+      "options": [
+        "İkisi de Tanrı ile tabiatı tamamen ayrı kabul eder.",
+        "Panteizmde Tanrı ve tabiat özdeşken vahdet-i vücudda Tanrı tabiatı aşan sıfatlara sahiptir.",
+        "Vahdet-i vücud Tanrı'nın varlığını reddeder.",
+        "Panteizm yalnızca çizgisel zamanı savunur."
+      ],
+      "correctIndex": 1,
+      "explanation": "Metinde vahdet-i vücud yaklaşımında tabiatın Tanrı'yı bütünüyle kapsamadığı belirtilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "126-127"
+      }
+    },
+    {
+      "id": 37,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "medium",
+      "question": "Hulûl ve zuhur arasındaki temel kavramsal ayrım hangisidir?",
+      "options": [
+        "Hulûlde iki ayrı varlık, zuhurda bir varlık söz konusudur.",
+        "Hulûlde tek varlık, zuhurda iki varlık vardır.",
+        "Her ikisi de yalnızca ruh göçüdür.",
+        "Her ikisi de yalnız bilgi aktarımıdır."
+      ],
+      "correctIndex": 0,
+      "explanation": "Hulûl ilahî varlığın bir insan bedenine girmesi, zuhur ise insan suretinde görünmesi anlamında açıklanır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "127"
+      }
+    },
+    {
+      "id": 38,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "medium",
+      "question": "Melek Tavus örneği hangi kavram çerçevesinde ele alınır?",
+      "options": [
+        "Siyasi ıslahat",
+        "Kâinatta görev üstlenen icracı varlık",
+        "Çizgisel zaman",
+        "Medrese silsilesi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap Melek Tavus'u mutlak Tanrı'ya bağlı icracı varlık anlayışı içinde örnek gösterir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "128"
+      }
+    },
+    {
+      "id": 39,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "easy",
+      "question": "Yezidilikte yaratılışa ilişkin mitos örneği hangisidir?",
+      "options": [
+        "Mihne tartışması",
+        "İncinin yaratılışı ve Enfer kuşu anlatısı",
+        "Gadir-i Hum rivayeti",
+        "Genel naiplik"
+      ],
+      "correctIndex": 1,
+      "explanation": "İnci motifi evrenin yaratılışına dair geleneksel anlatılardan biri olarak sunulur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "128"
+      }
+    },
+    {
+      "id": 40,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "medium",
+      "question": "Döngüsel zaman anlayışının çizgisel zamandan farkı nedir?",
+      "options": [
+        "Zamanın hiçbir dönem içermemesi",
+        "Yenilenme ve tekrar fikrini içermesi",
+        "Yalnız modern dönemi kapsaması",
+        "Her anın tekrarlanamaz olması"
+      ],
+      "correctIndex": 1,
+      "explanation": "Döngüsel anlayışta devirler tekrar eder; çizgisel anlayışta her an biriciktir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "129"
+      }
+    },
+    {
+      "id": 41,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "hard",
+      "question": "Karmatî İsmaililik ile Fatımî İsmaililiğin zaman anlayışında hangi ayrım vardır?",
+      "options": [
+        "Her iki yapı da devirli zamanı reddeder.",
+        "Karmatîler yedi yerine on iki imam devrini kabul eder.",
+        "Karmatîlerde yedinci natık sonu temsil ederken Fatımîlerde yedi devir daha geniş döngüler içinde devam eder.",
+        "Fatımîler çizgisel zamanı, Karmatîler binyılcılığı savunur."
+      ],
+      "correctIndex": 2,
+      "explanation": "Fatımî yaklaşımı yedili devirleri devam eden daha büyük bir döngünün parçası olarak değerlendirir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "129"
+      }
+    },
+    {
+      "id": 42,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "easy",
+      "question": "Dürzilikte yeniden doğuş için kullanılan kavram hangisidir?",
+      "options": [
+        "Takammus",
+        "Tathir",
+        "Tevil",
+        "Tevessül"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metindeki takammus anlayışında yeniden doğuşun aynı din ve cinsiyetle gerçekleştiği ifade edilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "130"
+      }
+    },
+    {
+      "id": 43,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "medium",
+      "question": "Dürzilikte dinî bilgi sahibi sınıf ve diğer mensuplar hangi adlarla ayrılır?",
+      "options": [
+        "Ukkal ve Cuhhal",
+        "Sefir ve Fakih",
+        "Usûlî ve Ahbârî",
+        "Mîr ve Kavvâl"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ukkal dinî sınıfı, Cuhhal ise diğer kesimi ifade eden ayrımdır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "130"
+      }
+    },
+    {
+      "id": 44,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "hard",
+      "question": "Burhanî, beyanî ve irfanî bilgi sistemlerinin doğru eşleştirmesi nedir?",
+      "options": [
+        "Akıl; nakil; sezgi",
+        "Akıl; sezgi; nakil",
+        "Sezgi; akıl; nakil",
+        "Nakil; sezgi; akıl"
+      ],
+      "correctIndex": 0,
+      "explanation": "Burhanî bilgi mantık ve akla, beyanî dil ve nakle, irfanî ise seçilmişlerin sezgisel bilgisine dayanır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "131"
+      }
+    },
+    {
+      "id": 45,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "medium",
+      "question": "Batınî yapıların ritüel ve sembollerindeki farklılaşmalar hangi olguyla ilişkilendirilebilir?",
+      "options": [
+        "Kutsallığın özel mekân, renk ve sembollerle ifade edilmesi",
+        "Bütün dinî uygulamaların tamamen kaldırılması",
+        "Silsile geleneğinin zorunlu olarak reddedilmesi",
+        "Bütün renklerin aynı anlamda kullanılması"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ünite ziyaret mekânları, yiyecek ve renk kuralları ile sembollerin farklı yapılarda özel anlam kazanmasını inceler.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "132-133"
+      }
+    },
+    {
+      "id": 46,
+      "topic": "Ünite 10 · Batınî Yapılanmalar",
+      "difficulty": "hard",
+      "question": "Küreselleşmenin kapalı topluluklar üzerindeki etkisine kitap hangi örneği verir?",
+      "options": [
+        "Bütün dış evliliklerin daha da yaygın biçimde yasaklanması",
+        "Sözlü kültürün hiçbir değişime uğramaması",
+        "Gizli bilgilerin açığa çıkması ve geleneklerin yeniden yorumlanması",
+        "Bütün toplulukların aynı mezhebe dönüşmesi"
+      ],
+      "correctIndex": 2,
+      "explanation": "İletişim ve diğer toplumlarla temas, gizlilik ve üyelik kuralları dahil çeşitli inanç ve uygulamaların sorgulanmasına yol açabilmektedir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "134"
+      }
+    },
+    {
+      "id": 47,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Yezidiliğin isim ve kökeni konusunda farklı görüşler bulunmasının metinde belirtilen nedeni nedir?",
+      "options": [
+        "Topluluğun hiçbir eski kültürle temas etmemesi",
+        "İlk dönemden itibaren herkesçe kabul edilen yazılı bir tarih bulunması",
+        "Tüm araştırmacıların aynı kökeni kabul etmesi",
+        "Sözlü kültürün gizlilik içinde aktarılması ve tarihsel verilerin sınırlı olması"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kapalı toplumsal yapı ve dinî bilginin sözlü aktarımı kesin tarihsel veri oluşturmayı güçleştirmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "138"
+      }
+    },
+    {
+      "id": 48,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "hard",
+      "question": "Kitap neden Haricî Yezidiyye ile sonraki Yezidiliğin özdeşleştirilmesini anakronizm olarak görür?",
+      "options": [
+        "Her ikisinin aynı tarihsel liderden gelmesi nedeniyle",
+        "Her ikisinin aynı tarikat olması nedeniyle",
+        "Yapı ve görüş bakımından ortaklık göstermeyip yalnızca isim benzerliği taşımaları nedeniyle",
+        "Yezidiliğin Haricîliğin bütün esaslarını kabul etmesi nedeniyle"
+      ],
+      "correctIndex": 2,
+      "explanation": "Metin iki yapının isim benzerliğinin tarihsel süreklilik kanıtı sayılamayacağını belirtir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "138"
+      }
+    },
+    {
+      "id": 49,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "easy",
+      "question": "Günümüzdeki Yezidiliğin tarihsel oluşumuyla ilişkilendirilen tarikat önderi kimdir?",
+      "options": [
+        "Muhammed b. Abdilvehhab",
+        "Muhammed el-Cevâd",
+        "Adî b. Müsâfir",
+        "Hişâm b. Hakem"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kitap, klasik kaynaklarda izlenebilen tarihsel gelişimi Adî b. Müsâfir ve tarikatıyla ilişkilendirir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "139"
+      }
+    },
+    {
+      "id": 50,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "easy",
+      "question": "Adî b. Müsâfir'in zaviyesini kurduğu yer neresidir?",
+      "options": [
+        "Kum",
+        "Erdebil",
+        "Der‘iyye",
+        "Laleş"
+      ],
+      "correctIndex": 3,
+      "explanation": "Laleş, Adî b. Müsâfir'in irşad faaliyetlerinin merkezidir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "139"
+      }
+    },
+    {
+      "id": 51,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Klasik kaynaklar Adî b. Müsâfir'i başlangıçta hangi çizgide tanıtır?",
+      "options": [
+        "Ehl-i Sünnet çizgisinde zâhid ve âlim",
+        "Kat‘iyye'nin kurucusu",
+        "Selefî modernist",
+        "Bâtınî İsmailî imam"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metin Adî'nin Sünnî tasavvuf çizgisini sonraki tarihsel dönüşümden ayrı değerlendirir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "140"
+      }
+    },
+    {
+      "id": 52,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "hard",
+      "question": "Hasan b. Adî dönemindeki sarsıntılar sonrasında Hakkâri'de kalan mensupların rolü nasıl açıklanır?",
+      "options": [
+        "Adeviyye'nin tüm mensuplarının Şam'a taşınması",
+        "İmamiyye'ye bütünüyle geçmeleri",
+        "Yerel kültürlerle etkileşim içinde yeni dinî yapılanmanın temellerini oluşturmaları",
+        "Bölgedeki bütün inançlarla ilişkilerini kesmeleri"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kitap, bölgede kalan mensupların yerel inanışlarla etkileşim içinde dönüşüm yaşadığını ileri sürer.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "140-142"
+      }
+    },
+    {
+      "id": 53,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Şerefnâme'nin Yezidilik tarihi açısından önemi nedir?",
+      "options": [
+        "İmamet nazariyesini kurması",
+        "XVI. yüzyılda Yezidi aşiretleri ve coğrafi dağılımları hakkında bilgi vermesi",
+        "Yezidiliğin ilk kutsal kitabı olması",
+        "Vehhabiliğin temel ilkelerini açıklaması"
+      ],
+      "correctIndex": 1,
+      "explanation": "Şerefhan Bidlisi'nin eseri topluluğun tarihsel varlığı ve bölgesel dağılımı hakkında veriler sunar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "143"
+      }
+    },
+    {
+      "id": 54,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Kitap Yezidilerin tarihsel göçlerini hangi etkenlerle ilişkilendirir?",
+      "options": [
+        "Bölgesel gerilimler ve askerlik meselesi",
+        "İmamiyye'nin gaybet anlayışı",
+        "Sanayi devrimiyle ortaya çıkan fabrika sistemi",
+        "Yalnızca hac ibadeti"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bölge beyleriyle gerilimler ve askerlik muafiyetinin kaldırılması göçlerin nedenleri arasında belirtilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "144"
+      }
+    },
+    {
+      "id": 55,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Göç sonrasında Yezidilerin karşılaştığı toplumsal dönüşüm sorunlarından biri hangisidir?",
+      "options": [
+        "İbn Suud ile ittifak yapılması",
+        "Usûlî fıkhın kurulması",
+        "Topluluk dışı evliliklere ilişkin kurallar",
+        "On iki imam listesinin belirlenmesi"
+      ],
+      "correctIndex": 2,
+      "explanation": "Farklı toplumlarla temas, evlilik kuralları ve kimlik gibi konuları yeniden gündeme getirmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "145"
+      }
+    },
+    {
+      "id": 56,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Melek Tavus'a dair kitapta aktarılan daha yaygın Yezidi anlatısında baş melek oluşunun gerekçesi nedir?",
+      "options": [
+        "Yalnız Tanrı'ya secde etme emrine bağlı kalışı",
+        "İmamet makamına seçilmesi",
+        "Bir tarikatın siyasi başkanı olması",
+        "Yedi imamın sonuncusu olması"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aktarılan inançta Azazil'in sadece Tanrı'ya secde ederek imtihanı geçtiği ve Melek Tavus olarak ödüllendirildiği belirtilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "146"
+      }
+    },
+    {
+      "id": 57,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "hard",
+      "question": "Yedi melek söyleminden Melek Tavus vurgusuna geçiş, metinde nasıl açıklanır?",
+      "options": [
+        "Tüm din adamı sınıflarının kaldırılmasıyla",
+        "Yedi melek anlayışının zamanla önem kaybedip Melek Tavus'un merkezî hale gelmesiyle",
+        "Mutlak Tanrı inancının bütünüyle ortadan kalkmasıyla",
+        "Çizgisel zaman fikrinin zorunlu hale gelmesiyle"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ünite, yedi meleğe yüklenen işlevin süreç içinde silikleştiğini ve Melek Tavus vurgusunun güçlendiğini anlatır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "146"
+      }
+    },
+    {
+      "id": 58,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "easy",
+      "question": "Yezidilikte hac ibadetinin odağında hangi mekân bulunur?",
+      "options": [
+        "Kum'daki hadis medresesi",
+        "Erdebil tekkesi",
+        "Der‘iyye",
+        "Adî b. Müsâfir'in Laleş'teki türbesi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Kitaba göre hac geleneği tarihsel dönüşüm sonucunda Laleş'teki türbe merkezli hale gelmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "147"
+      }
+    },
+    {
+      "id": 59,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "easy",
+      "question": "Laleş'teki türbeden alınıp taşınan kutsal toprağa hangi ad verilir?",
+      "options": [
+        "Berat",
+        "Cefr",
+        "Tathir",
+        "Nass"
+      ],
+      "correctIndex": 0,
+      "explanation": "Berat adı verilen toprak, kitapta evlilik ve defin gibi törenlerle de ilişkilendirilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "147"
+      }
+    },
+    {
+      "id": 60,
+      "topic": "Ünite 11 · Yezidilik",
+      "difficulty": "medium",
+      "question": "Yezidi toplumsal yapısında Mîr ve Baba Şeyh'in işlevleri nasıl ayrılır?",
+      "options": [
+        "İkisi de yalnızca saz eşliğinde ilahi okur.",
+        "Her ikisi de özel imam vekilidir.",
+        "Mîr siyasi ve sosyal reis; Baba Şeyh dinî otoritedir.",
+        "Mîr yalnız mürid; Baba Şeyh siyasi devlet başkanıdır."
+      ],
+      "correctIndex": 2,
+      "explanation": "Metin Mîr'i toplumun siyasi ve sosyal reisi, Baba Şeyh'i dinî otorite içinde tanımlar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "148"
+      }
+    },
+    {
+      "id": 61,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "easy",
+      "question": "Modern İslamcılığın ortaya çıkışında hangi tarihsel gelişme önemli rol oynamıştır?",
+      "options": [
+        "Hasan el-Askerî'nin ölümü",
+        "Büveyhilerin Bağdat'ı ele geçirmesi",
+        "Fatımîlerin kuruluşu",
+        "Batı'nın sanayi ve ekonomik ilerlemesi karşısındaki gerileme ve sömürgeleşme"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ünite Batı'nın güçlenmesi ve İslam dünyasının gerilemesine karşı çözüm arayışlarıyla İslamcılığı ilişkilendirir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "152"
+      }
+    },
+    {
+      "id": 62,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "easy",
+      "question": "İhya, tecdid ve ıslah kavramlarının sırasıyla doğru anlamları hangisidir?",
+      "options": [
+        "Diriliş, düzeltme, yenilenme",
+        "Diriliş, yenilenme, düzeltme",
+        "Yenilenme, düzeltme, diriliş",
+        "Düzeltme, diriliş, yenilenme"
+      ],
+      "correctIndex": 1,
+      "explanation": "Üç kavram İslamcılık adı verilen düşünsel arayışlarda farklı vurgu alanlarını ifade eder.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "153"
+      }
+    },
+    {
+      "id": 63,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "İlk İslamcıların ortak hedefleri arasında hangisi bulunur?",
+      "options": [
+        "Dinî kurumların hiçbir değişikliğe uğramaması",
+        "Ümmetin birlik fikrini terk etmek",
+        "Batı'nın bütün ilmî birikimini reddetmek",
+        "Eğitimin ıslahı ve taklitçiliğin eleştirisi"
+      ],
+      "correctIndex": 3,
+      "explanation": "İlk İslamcılar eğitim, düşünce ve kurumların geliştirilmesini, toplumsal güçlenmenin araçları olarak görmüşlerdir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "153"
+      }
+    },
+    {
+      "id": 64,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "Seyyid Ahmed Han'ın hadislerin değerlendirilmesinde öne çıkardığı ölçüt nedir?",
+      "options": [
+        "Tarikat silsilesine bağlılık",
+        "Yalnız ravi sayısı",
+        "İmamın özel vekilinin onayı",
+        "Akıl ve tabiata uygunluk"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ahmed Han akla ve tabiata uymadığını düşündüğü hadisleri reddeden bir yaklaşım geliştirmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "153-154"
+      }
+    },
+    {
+      "id": 65,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "hard",
+      "question": "Efgânî ile Muhammed Abduh'un öncelikleri arasındaki fark hangisidir?",
+      "options": [
+        "İkisi de çağdaş dünyayla ilişkiyi bütünüyle reddetmiştir.",
+        "Efgânî siyasi faaliyetlere, Abduh eğitim ve kurum reformuna daha çok ağırlık vermiştir.",
+        "İkisi de eğitimi gereksiz görmüştür.",
+        "Abduh siyasi inkılâba, Efgânî yalnız inzivaya yönelmiştir."
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap Abduh'un hocası Efgânî'ye göre siyasete daha mesafeli durduğunu belirtir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "154"
+      }
+    },
+    {
+      "id": 66,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "Mustafa Sabri Efendi'nin İslamcılık içindeki yaklaşımı nasıl tanımlanır?",
+      "options": [
+        "Karmatî irfancılık",
+        "Tarihselci modernizm",
+        "Modernizm karşıtı muhafazakâr çizgi",
+        "Ahbârî hadisçilik"
+      ],
+      "correctIndex": 2,
+      "explanation": "Sabri Efendi aşırı bulduğu modern yorumları eleştirmiş, bununla birlikte İslam'ın bilimle çatışmadığını savunmuştur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "155"
+      }
+    },
+    {
+      "id": 67,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "easy",
+      "question": "Osmanlı İslamcılığının II. Meşrutiyet sonrasındaki gelişimi hangi dergiyle ilişkilendirilir?",
+      "options": [
+        "Bihâru'l-Envâr",
+        "Sırât-ı Müstakîm",
+        "Şerefnâme",
+        "Menâr"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap 1908'de yayına başlayan Sırât-ı Müstakîm çevresini hareketin başlangıcı olarak ele alır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "155"
+      }
+    },
+    {
+      "id": 68,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "1925–1950 arasında İslamcı aydınların ağırlık verdiği konular hangileridir?",
+      "options": [
+        "Yalnız seçim kampanyaları",
+        "Devirli zaman ve tenasüh",
+        "İman, ibadet ve ahlak",
+        "Safevi devlet yapılanması"
+      ],
+      "correctIndex": 2,
+      "explanation": "Kitaba göre 1950'lerde önceki fikrî birikim sosyal ve siyasi projelere daha fazla taşınmıştır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "156"
+      }
+    },
+    {
+      "id": 69,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "easy",
+      "question": "Gelenekçilik içindeki üç temel kol hangi seçenekte doğru verilmiştir?",
+      "options": [
+        "İhya, tecdid, ıslah",
+        "Selefiyye, medrese, tarikat",
+        "Kültürel, siyasal, tarihselci",
+        "Burhanî, beyanî, irfanî"
+      ],
+      "correctIndex": 1,
+      "explanation": "Bu üç gelenekçi kol sırasıyla hadis, fıkıh ve tasavvufu merkeze alır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "157"
+      }
+    },
+    {
+      "id": 70,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "Metin merkezli din anlayışı bakımından medrese gelenekçiliğini belirleyen unsur hangisidir?",
+      "options": [
+        "Sadece ilhamla elde edilen bilgi",
+        "Yalnızca modern tarihsel şartlar",
+        "Siyasi iktidarı ele geçirme programı",
+        "Bağlı olunan fıkhî ve itikadî mezhebin klasik metinleri"
+      ],
+      "correctIndex": 3,
+      "explanation": "Medrese gelenekçiliğinde mezhebin klasik metinleri merkezdeyken tarikat geleneği tasavvufi kaynaklara da önem verir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "157-158"
+      }
+    },
+    {
+      "id": 71,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "Diyobendiyye kitapta hangi gelenekçiliğe örnek gösterilir?",
+      "options": [
+        "Tarihselci modernizm",
+        "Siyasal ıslahatçılık",
+        "Gelenekselcilik",
+        "Medrese gelenekçiliği"
+      ],
+      "correctIndex": 3,
+      "explanation": "Diyobendiyye, fıkıh temelli medrese geleneğinin geniş etkili bir örneği olarak anılır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "159"
+      }
+    },
+    {
+      "id": 72,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "hard",
+      "question": "Kültürel ıslahatçılık ile siyasal ıslahatçılık arasındaki temel yöntem farkı nedir?",
+      "options": [
+        "Kültürel yaklaşım yönetimden, siyasal yaklaşım yalnız bireyin eğitiminden başlar.",
+        "İkisi de geleneğin her biçimini mutlak kabul eder.",
+        "Kültürel yaklaşım tabandan, siyasal yaklaşım yönetimden başlayarak değişim hedefler.",
+        "İkisi de bütün toplumsal faaliyeti reddeder."
+      ],
+      "correctIndex": 2,
+      "explanation": "Kültürel ıslahat eğitim ve toplum odaklıdır; siyasal ıslahat yönetim üzerinden değişimi hedefler.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "160"
+      }
+    },
+    {
+      "id": 73,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "medium",
+      "question": "İslam modernizminin Batı modernizminden farklı olarak önerdiği temel çözüm nedir?",
+      "options": [
+        "Dini terk etmek yerine geleneği bilimsel ve aklî eleştiriye tabi tutmak",
+        "Din dahil bütün eski kurumları tamamen kaldırmak",
+        "Bütün gelenekleri sorgulamadan korumak",
+        "Dini yalnız siyasi otoriteye indirgemek"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kitap İslam modernistlerinin geleneğin eleştirilmesiyle dinin özüne ulaşma hedefini vurgular.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "161"
+      }
+    },
+    {
+      "id": 74,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "hard",
+      "question": "Tarihselci modernistlerin metinselci modernistlere yönelttiği temel eleştiri hangisidir?",
+      "options": [
+        "Kur'an'ın indiği şartlara aşırı önem verilmesi",
+        "Silsilenin çok ayrıntılı kurulması",
+        "Kur'an'ın indiği tarihsel şartların yeterince dikkate alınmaması",
+        "Tarikat eğitiminden yararlanılması"
+      ],
+      "correctIndex": 2,
+      "explanation": "Tarihselci yaklaşım, hükümlerin nedenlerini anlamak için ilk bağlamı inceleyip güncel çözümlere ulaşmayı amaçlar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "162"
+      }
+    },
+    {
+      "id": 75,
+      "topic": "Ünite 12 · İslamcılık ve Çağdaş İslam Akımları",
+      "difficulty": "easy",
+      "question": "Dinlerin aşkın birlikteliğini savunan yaklaşım hangi adla anılır?",
+      "options": [
+        "Medrese gelenekçiliği",
+        "Gelenekselcilik",
+        "Siyasal ıslahatçılık",
+        "Metinselci modernizm"
+      ],
+      "correctIndex": 1,
+      "explanation": "Traditionalism olarak anılan gelenekselcilik, gelenekçilikten ayrı olarak ezelî hikmet ve dinlerin aşkın birlikteliği tezini savunur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "162"
+      }
+    },
+    {
+      "id": 76,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "easy",
+      "question": "Vehhabilik ilk olarak hangi bölgede ortaya çıkmıştır?",
+      "options": [
+        "Kum",
+        "Necd",
+        "Maveraünnehir",
+        "Laleş"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ünite bu hareketin Arap Yarımadası'ndaki Necd bölgesinde doğduğunu belirtir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "175"
+      }
+    },
+    {
+      "id": 77,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "easy",
+      "question": "Muhammed b. Abdilvehhab 1744 yılında kiminle ittifak kurmuştur?",
+      "options": [
+        "Şerif Murtazâ",
+        "Şah Tahmasb",
+        "Muhammed b. Suud",
+        "Mehmet Ali Paşa"
+      ],
+      "correctIndex": 2,
+      "explanation": "Der‘iyye'deki ittifak, dinî hareket ile yerel siyasi güç arasında bir ortaklık kurmuştur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "167"
+      }
+    },
+    {
+      "id": 78,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "hard",
+      "question": "İbn Abdilvehhab ile Muhammed b. Suud arasındaki ittifakın karşılıklı faydası neydi?",
+      "options": [
+        "İlkine siyasi destek, ikincisine nüfuzunu genişletme fırsatı sağlaması",
+        "Osmanlı yönetiminin doğrudan hareketi kurması",
+        "İkisinin de siyasi faaliyetlerden çekilmesi",
+        "İlkine İran'da, ikincisine Laleş'te dinî otorite vermesi"
+      ],
+      "correctIndex": 0,
+      "explanation": "İttifak dinî fikirlerin yayılması ile siyasi hâkimiyetin genişlemesi amaçlarını birleştirmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "167"
+      }
+    },
+    {
+      "id": 79,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "medium",
+      "question": "Osmanlı yönetiminin başlangıçta Vehhabi hareketini yeterince önemsememesinin gerekçelerinden biri nedir?",
+      "options": [
+        "İç ve dış sıkıntılarla uğraşması ve hareketin tehdit oluşturmayacağını düşünmesi",
+        "Hareketin hiçbir yerel destek bulamaması",
+        "Hareketin Büveyhiler tarafından kurulması",
+        "Hareketin yalnızca İran'da yayılması"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kitap, imparatorluğun diğer sorunlarını ve hareketin gücüne dair ilk değerlendirmelerini nedenler arasında sayar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "168"
+      }
+    },
+    {
+      "id": 80,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "easy",
+      "question": "Vehhabiliğin kurucusunu mensuplarının değerlendirme biçimi hangisidir?",
+      "options": [
+        "On ikinci imam",
+        "Adeviyye şeyhi",
+        "Selef akidesini canlandıran bir müceddid",
+        "Yeni bir peygamber"
+      ],
+      "correctIndex": 2,
+      "explanation": "Mensupları onu yeni mezhep kurmaktan ziyade selefî inancı yenileyen bir âlim olarak görür.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "169"
+      }
+    },
+    {
+      "id": 81,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "easy",
+      "question": "İbn Abdilvehhab'ın doktrininin özünü anlattığı kabul edilen temel eseri hangisidir?",
+      "options": [
+        "Bihâru'l-Envâr",
+        "Kitâbü't-Tevhid",
+        "el-Kâfî",
+        "Mushaf-ı Fâtıma"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap, Kitâbü't-Tevhid'i hareketin öğretisini özetleyen temel eseri olarak tanıtır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "170"
+      }
+    },
+    {
+      "id": 82,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "medium",
+      "question": "İsim ve sıfatların tevhidi anlayışında hangi yöntem benimsenir?",
+      "options": [
+        "Sıfatları yalnızca mecaz kabul etmek",
+        "Sıfatları bütünüyle reddetmek",
+        "Sıfatları ruh göçüyle açıklamak",
+        "Sıfatları geldiği şekilde kabul edip tevil etmemek"
+      ],
+      "correctIndex": 3,
+      "explanation": "Vehhabi öğretisinde isim ve sıfatlar nakledildiği biçimde kabul edilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "171"
+      }
+    },
+    {
+      "id": 83,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "medium",
+      "question": "Rububiyet ile uluhiyet tevhidi arasındaki fark hangisidir?",
+      "options": [
+        "İlki ibadeti, ikincisi ruh göçünü ifade eder.",
+        "İkisi de yalnız dinî sınıfları tanımlar.",
+        "İlki imamet, ikincisi genel vekâletle ilgilidir.",
+        "İlki Allah'ın rab ve malik oluşunu, ikincisi ibadetin yalnız O'na yönelmesini ifade eder."
+      ],
+      "correctIndex": 3,
+      "explanation": "Ünite bu iki tevhid türünü birbirinden ayırır; rububiyet egemenlik, uluhiyet ibadetle ilgilidir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "171"
+      }
+    },
+    {
+      "id": 84,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "medium",
+      "question": "Vehhabi öğretisinin büyük ve küçük şirk ayrımında küçük şirk neyi ifade eder?",
+      "options": [
+        "İmametin siyasi makam olmasını",
+        "Şirki çağrıştıran sözlü veya fiilî aşırılıkları",
+        "Yalnız başka bir mezhebe mensup olmayı",
+        "Zamanın döngüsel olduğunu savunmayı"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metinde küçük şirk bu tür davranışlarla, büyük şirk ise ibadeti Allah'tan başkasına yöneltme ile ilişkilendirilir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "171-172"
+      }
+    },
+    {
+      "id": 85,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "easy",
+      "question": "İbn Abdilvehhab'ın ibadet amacıyla ziyaret edilebileceğini belirttiği mescitler hangileridir?",
+      "options": [
+        "Mescid-i Haram, Laleş, Erdebil",
+        "Mescid-i Haram, Mescid-i Nebevî, Mescid-i Aksa",
+        "Laleş, Erdebil, Kum",
+        "Mescid-i Nebevî, Der‘iyye, Kum"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kitap bu üç mescidi istisna olarak aktarır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "172"
+      }
+    },
+    {
+      "id": 86,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "hard",
+      "question": "Vehhabi yaklaşımda kabul edilebilir tevessül ile bid‘at sayılan tevessül nasıl ayrılır?",
+      "options": [
+        "Her türlü tevessül kayıtsız kabul edilir.",
+        "Allah'ın isimleri ve salih amellerle yönelme kabul edilir; salih kişilerin hürmetine isteme reddedilir.",
+        "İkisi de sadece hac yolculuğu anlamına gelir.",
+        "Salih kişilere tevessül kabul edilir, Allah'ın isimlerine başvurma reddedilir."
+      ],
+      "correctIndex": 1,
+      "explanation": "Metin tevessülü iki kategoriye ayırır ve ikinci türü eleştiren yaklaşımı açıklar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "172"
+      }
+    },
+    {
+      "id": 87,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "medium",
+      "question": "Vehhabi anlayışta müteşabih ayetlere yönelik yaklaşım hangisidir?",
+      "options": [
+        "Zahirî anlamı esas almak ve tevile karşı çıkmak",
+        "Her ayeti tarihsel bağlama göre yeniden yorumlamak",
+        "Kur'an'ı delil saymamak",
+        "Yalnız sezgiyle açıklamak"
+      ],
+      "correctIndex": 0,
+      "explanation": "Ünite zahirî okuma, amel-iman ilişkisi ve nakle verilen önemi görüşler arasında aktarır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "173"
+      }
+    },
+    {
+      "id": 88,
+      "topic": "Ünite 13 · Vehhabilik",
+      "difficulty": "hard",
+      "question": "Osmanlıların hareketi Haricilikle karşılaştırmasının metinde belirtilen gerekçesi hangisidir?",
+      "options": [
+        "İki hareketin aynı kurucuya sahip olması",
+        "Her ikisinin On iki İmamcı oluşu",
+        "Zahirî okuma ve tekfir yaklaşımı bakımından benzerlik görmeleri",
+        "İkisinin aynı tarihte ortaya çıkması"
+      ],
+      "correctIndex": 2,
+      "explanation": "Bu tarihsel karşılaştırma, metinde belirli yöntem ve tutum benzerliklerine dayandırılır; özdeşlik iddiası değildir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "174"
+      }
+    },
+    {
+      "id": 89,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "easy",
+      "question": "Kitapta ilk temel tarihsel kutuplaşma hangisi olarak ele alınır?",
+      "options": [
+        "Cemaat-fırka",
+        "Bidat-sünnet",
+        "Fatımî-Abbasi",
+        "Rey-hadis"
+      ],
+      "correctIndex": 0,
+      "explanation": "İlk kutuplaşma siyasi ve sosyolojik özellik taşır; diğer ayrışmalar daha sonraki süreçlerde oluşur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "178"
+      }
+    },
+    {
+      "id": 90,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "easy",
+      "question": "Cemaat-fırka kutuplaşmasının ilk fırka aktörü olarak hangisi gösterilir?",
+      "options": [
+        "Maturidilik",
+        "Haricilik",
+        "Eşarilik",
+        "Vehhabilik"
+      ],
+      "correctIndex": 1,
+      "explanation": "Kalaycı'nın değerlendirmesinde Haricilik erken siyasi-sosyolojik ayrışmanın ilk fırka aktörüdür.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "178"
+      }
+    },
+    {
+      "id": 91,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "medium",
+      "question": "Bidat-sünnet kutuplaşmasının oluşumunda hangi gelişme etkili olmuştur?",
+      "options": [
+        "Sanayi devriminin başlaması",
+        "Dinin sınırlarının tartışılması ve ilk dönem tecrübesinin sünnet adıyla idealize edilmesi",
+        "Adeviyye'nin Laleş'te kurulması",
+        "İran'da Pehlevi reformlarının yapılması"
+      ],
+      "correctIndex": 1,
+      "explanation": "Dinin kapsamına ilişkin yeni tartışmalar karşısında ilk dönem tecrübesine yönelim güçlenmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "179"
+      }
+    },
+    {
+      "id": 92,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "medium",
+      "question": "Rey ve hadis taraftarlığı kutuplaşması hangi soruna odaklanır?",
+      "options": [
+        "İmamların kaç kişi olduğuna",
+        "Dinî ve hukukî meselelerin çözümünde akıl ve naklin sınırlarına",
+        "Ruhun kaç kez dünyaya döneceğine",
+        "Etnik kimliğin tek bir dine indirgenmesine"
+      ],
+      "correctIndex": 1,
+      "explanation": "Üçüncü ayrışma, yöntem açısından akıl ve naklin rolü üzerinde şekillenmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "179"
+      }
+    },
+    {
+      "id": 93,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "hard",
+      "question": "Kitapta rey-hadis kutuplaşmasının başka bir mezhep içindeki tezahürü olarak hangi ayrım verilir?",
+      "options": [
+        "İmamiyye'de Usûlî-Ahbârî ayrımı",
+        "Yezidilikte Mîr-Mürid ayrımı",
+        "Dürzilikte Ukkal-Cuhhal ayrımı",
+        "Gelenekselcilikte ezelî hikmet anlayışı"
+      ],
+      "correctIndex": 0,
+      "explanation": "Özet, aynı yöntemsel gerilimin farklı yapılar içinde de ortaya çıktığını Usûlî-Ahbârî örneğiyle açıklar.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "187"
+      }
+    },
+    {
+      "id": 94,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "medium",
+      "question": "Fatımî-Abbasi kutuplaşmasının merkezinde hangi gelişme bulunmaktadır?",
+      "options": [
+        "Fatımîlerin Abbasi halifeliğine alternatif bir iddia ortaya koyması",
+        "Ca‘fer es-Sâdık'ın ilmî faaliyetleri",
+        "Büveyhilerin İslamcılık hareketini kurması",
+        "Pehlevilerin Safevilerle ittifak kurması"
+      ],
+      "correctIndex": 0,
+      "explanation": "Fatımîlerin devletleşmesi Abbasi halifeliğinin siyasi ve sembolik konumunu yeniden şekillendirmiştir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "180"
+      }
+    },
+    {
+      "id": 95,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "hard",
+      "question": "Fatımîler karşısında Abbasi halifeliğinin siyasi açıdan zayıflamasına rağmen önemini koruması nasıl açıklanır?",
+      "options": [
+        "Sünnilikle özdeşleşen sembolik misyonunun başka devletlerce önemsenmesiyle",
+        "Bütün siyasi yetkilerini geri almasıyla",
+        "Mezhepsel aidiyetlerin hiçbir önem taşımamasıyla",
+        "Fatımîlerle aynı hilafet iddiasında birleşmesiyle"
+      ],
+      "correctIndex": 0,
+      "explanation": "Kitap Selçuklu ve Gazneli gibi devletlerin Abbasi halifeliğinin sembolik konumunu devam ettirdiğini vurgular.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "180"
+      }
+    },
+    {
+      "id": 96,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "easy",
+      "question": "Kitap Ehl-i Sünnet'in günümüze intikal eden üç kolunu nasıl sıralar?",
+      "options": [
+        "İsmaililik, Zeydiyye, İmamiyye",
+        "Ehl-i Hadis, Eşarilik, Maturidilik",
+        "Dürzilik, Nusayrilik, Yezidilik",
+        "Usûlîlik, Ahbârîlik, Vâkıfa"
+      ],
+      "correctIndex": 1,
+      "explanation": "Ünite Sünnî düşüncenin üç kolunu bu şekilde ifade eder.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "181"
+      }
+    },
+    {
+      "id": 97,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "medium",
+      "question": "Ehl-i Rey ile Ehl-i Hadis arasındaki temel metodolojik fark hangisidir?",
+      "options": [
+        "Ehl-i Hadis kıyası esas alırken Ehl-i Rey her türlü aklı reddeder.",
+        "İki çizgi de yalnızca keşf ve ilhamı kullanır.",
+        "İki çizgi de imametin on ikiyle sınırlandırılmasını savunur.",
+        "Ehl-i Rey içtihada daha açıkken Ehl-i Hadis rivayeti merkeze alır."
+      ],
+      "correctIndex": 3,
+      "explanation": "Metin hukukî ve dinî meselelerde akıl yürütme ile rivayet arasındaki yöntem farklılığına dikkat çeker.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "182"
+      }
+    },
+    {
+      "id": 98,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "hard",
+      "question": "İlk dönem sahabeye dair Şiî ve Sünnî tarih algısındaki farklılık hangi mesele üzerinden açıklanmaktadır?",
+      "options": [
+        "Kültürel ıslahatın araçları",
+        "Modernizm ve gelenekselcilik",
+        "Yalnızca medrese eğitim yöntemleri",
+        "Hz. Ali'nin imameti ve ilk halifelerin meşruiyetinin değerlendirilmesi"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ünite, erken siyasi hadiselerin sonraki mezhepsel kabullerle farklı biçimlerde yorumlanmasını ele alır.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "183"
+      }
+    },
+    {
+      "id": 99,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "medium",
+      "question": "Büveyhilerin Bağdat'taki mezhep politikalarının kitapta belirtilen toplumsal sonucu nedir?",
+      "options": [
+        "Bütün mezhep farklılıklarının ortadan kalkması",
+        "Osmanlı İslamcılığının sona ermesi",
+        "Ehl-i Rey ile Ehl-i Hadis ayrımının ilk kez doğması",
+        "Hanbeliler ile İmamî Şiiler arasındaki gerilimlerin artması"
+      ],
+      "correctIndex": 3,
+      "explanation": "Ünite, ritüeller ve toplumsal dengelerle ilgili politikaların mezhepsel gerilimleri güçlendirdiğini belirtir.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "184"
+      }
+    },
+    {
+      "id": 100,
+      "topic": "Ünite 14 · Günümüz Sosyal ve Siyasal Problemleri",
+      "difficulty": "hard",
+      "question": "Irak ve Suriye'deki çatışmaların etno-mezhepsel kimlikler açısından temel açıklaması hangisidir?",
+      "options": [
+        "Bütün tarafların aynı dinî sebeplerle hareket etmesi",
+        "Siyasi iktidar mücadelesinde etnik ve mezhepsel aidiyetlerin iç içe geçmesi",
+        "Yalnız ibadet biçimlerindeki ayrımlar",
+        "Sadece eski kelâmî tartışmaların değişmeden sürmesi"
+      ],
+      "correctIndex": 1,
+      "explanation": "Metin siyasal dışlanma ve iktidar mücadelelerinin mezhepsel kimliklerle birleştiğini, çatışmaların yalnız dinî ihtilaflara indirgenemeyeceğini savunur.",
+      "source": {
+        "file": "2026 2027  Yaşayan İslam Mezhepleri Ders Kitabı 14 ünite.pdf",
+        "page": "185-186"
+      }
+    }
+  ]
+}

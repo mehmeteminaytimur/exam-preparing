@@ -1,0 +1,40 @@
+{
+  "$schema": "https://json-schema.org/draft/2020-12/schema",
+  "title": "Exam Preparation Question Bank v1",
+  "type": "object",
+  "additionalProperties": false,
+  "required": ["schemaVersion", "course", "questions"],
+  "properties": {
+    "schemaVersion": {"type": "integer", "const": 1},
+    "course": {
+      "type": "object",
+      "additionalProperties": false,
+      "required": ["name", "language"],
+      "properties": {
+        "name": {"type":"string","minLength":1,"maxLength":120,"pattern":"\\S"},
+        "language": {"type":"string","maxLength":35,"pattern":"^[a-z]{2,3}(?:-[A-Za-z0-9]{2,8})*$"}
+      }
+    },
+    "questions": {
+      "type":"array","minItems":1,"maxItems":2000,
+      "items":{"$ref":"#/$defs/question"}
+    }
+  },
+  "$defs": {
+    "question": {
+      "type":"object",
+      "additionalProperties":false,
+      "required":["id","topic","difficulty","question","options","correctIndex","explanation","source"],
+      "properties":{
+        "id":{"type":"integer","minimum":1,"maximum":9007199254740991},
+        "topic":{"type":"string","minLength":1,"maxLength":160,"pattern":"\\S"},
+        "difficulty":{"enum":["easy","medium","hard"]},
+        "question":{"type":"string","minLength":1,"maxLength":4000,"pattern":"\\S"},
+        "options":{"type":"array","minItems":4,"maxItems":4,"uniqueItems":true,"items":{"type":"string","minLength":1,"maxLength":2000,"pattern":"\\S"}},
+        "correctIndex":{"type":"integer","minimum":0,"maximum":3},
+        "explanation":{"type":"string","minLength":1,"maxLength":6000,"pattern":"\\S"},
+        "source":{"oneOf":[{"type":"null"},{"type":"object","required":["file","page"],"additionalProperties":false,"properties":{"file":{"type":"string","minLength":1,"maxLength":240,"pattern":"\\S"},"page":{"oneOf":[{"type":"integer","minimum":1,"maximum":9007199254740991},{"type":"string","pattern":"^[1-9][0-9]{0,8}(?:[–-][1-9][0-9]{0,8})?$"}]}}}]}
+      }
+    }
+  }
+}

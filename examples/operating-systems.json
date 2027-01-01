@@ -1,0 +1,909 @@
+{
+  "schemaVersion": 1,
+  "course": {
+    "name": "Operating Systems",
+    "language": "en"
+  },
+  "questions": [
+    {
+      "id": 1,
+      "topic": "Week 9 · Page faults",
+      "difficulty": "medium",
+      "question": "All frames are occupied and a dirty page is selected for eviction. What must happen before its frame is reused?",
+      "options": [
+        "The modified page must be written back to storage.",
+        "The entire page table must be deleted.",
+        "The dirty bit alone must be cleared.",
+        "The process must always be terminated."
+      ],
+      "correctIndex": 0,
+      "explanation": "Dirty bit, sayfanın RAM'deyken değiştirildiğini belirtir. Değişikliklerin kaybolmaması için sayfa çıkarılmadan önce backing store'a yazılır; ardından frame yeni sayfa için kullanılabilir.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 2,
+      "topic": "Week 9 · Optimal",
+      "difficulty": "medium",
+      "question": "Why is the Optimal page replacement algorithm impractical in a running system?",
+      "options": [
+        "It requires knowledge of future page references.",
+        "It always evicts the most recently used page.",
+        "It requires every page to be dirty.",
+        "It cannot operate with a fixed number of frames."
+      ],
+      "correctIndex": 0,
+      "explanation": "Optimal, gelecekte en geç kullanılacak sayfayı çıkarır. OS gelecekteki referans dizisini bilemediği için bu algoritma pratikte uygulanamaz; diğer algoritmalar için teorik alt sınırdır.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 3,
+      "topic": "Week 9 · FIFO",
+      "difficulty": "medium",
+      "question": "With three initially empty frames, FIFO receives the sequence 1, 2, 3, 1, 4. Which page is evicted when 4 arrives?",
+      "options": [
+        "1",
+        "2",
+        "3",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "1, 2 ve 3 sırayla yüklenir. 1'e tekrar erişilmesi FIFO sırasını değiştirmez. 4 geldiğinde en eski yüklenen sayfa 1 olduğu için çıkarılır.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 4,
+      "topic": "Week 9 · Belady's anomaly",
+      "difficulty": "hard",
+      "question": "For the reference string 1, 2, 3, 4, 1, 2, 5, 1, 2, 3, 4, 5, which FIFO result demonstrates Belady's anomaly?",
+      "options": [
+        "9 faults with 3 frames; 10 with 4 frames",
+        "10 faults with 3 frames; 9 with 4 frames",
+        "9 faults with both frame counts",
+        "3 faults with 3 frames; 4 with 4 frames"
+      ],
+      "correctIndex": 0,
+      "explanation": "FIFO'da frame sayısı artınca fault sayısı her zaman azalmaz. Bu örnekte 3 frame ile 9, 4 frame ile 10 fault oluşur. Buna Belady's anomaly denir.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 5,
+      "topic": "Week 9 · LRU",
+      "difficulty": "hard",
+      "question": "With three initially empty frames, LRU receives 1, 2, 3, 1, 4. Which page is evicted when 4 arrives?",
+      "options": [
+        "2",
+        "1",
+        "3",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "LRU yüklenme zamanına değil, son erişim zamanına bakar. 1 yeniden kullanıldığı için en eski erişim 2'ye aittir. FIFO olsaydı 1 çıkarılırdı.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 6,
+      "topic": "Week 9 · Clock",
+      "difficulty": "medium",
+      "question": "During Clock replacement, the hand encounters a page whose reference bit is 1. What happens?",
+      "options": [
+        "Clear the reference bit and advance the hand.",
+        "Evict the page immediately.",
+        "Set the dirty bit and stop.",
+        "Reset all page table entries."
+      ],
+      "correctIndex": 0,
+      "explanation": "Reference bit 1 sayfanın yakın zamanda kullanıldığını gösterir. Clock bu biti 0 yapıp sayfaya ikinci şans verir; bit 0 olan aday bulunduğunda eviction yapılır.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 7,
+      "topic": "Week 9 · Thrashing",
+      "difficulty": "medium",
+      "question": "Which observation most strongly suggests thrashing?",
+      "options": [
+        "A high page fault rate and low CPU utilization",
+        "A low page fault rate and high CPU utilization",
+        "A larger file descriptor table",
+        "A smaller disk transfer time"
+      ],
+      "correctIndex": 0,
+      "explanation": "Aktif sayfalar için yeterli frame yoksa sürekli page fault oluşur. CPU disk I/O beklediği için utilization düşer. Daha az süreci RAM'de tutmak veya RAM eklemek çözüm olabilir.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "3–4"
+      }
+    },
+    {
+      "id": 8,
+      "topic": "Week 9 · Working set",
+      "difficulty": "hard",
+      "question": "The references in a working-set window are A, B, A, C, B. What is the working-set size?",
+      "options": [
+        "3",
+        "5",
+        "2",
+        "4"
+      ],
+      "correctIndex": 0,
+      "explanation": "Working set, pencere boyunca erişilen benzersiz sayfaların kümesidir. A, B ve C olmak üzere üç farklı sayfa vardır. Tekrar eden erişimler tekrar sayılmaz.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "4"
+      }
+    },
+    {
+      "id": 9,
+      "topic": "Week 9 · Allocation",
+      "difficulty": "medium",
+      "question": "Which property distinguishes global frame allocation from fixed local allocation?",
+      "options": [
+        "A process may evict a page belonging to another process.",
+        "Every process reserves an identical permanent frame count.",
+        "Page faults never affect another process.",
+        "Each process has a separate physical RAM device."
+      ],
+      "correctIndex": 0,
+      "explanation": "Global allocation ortak frame havuzundan yararlanır; bir sürecin fault'u başka bir sürecin sayfasını çıkarabilir. Local allocation ise süreç başına ayrılan frame sınırını korur.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "4"
+      }
+    },
+    {
+      "id": 10,
+      "topic": "Week 9 · Demand paging / CoW",
+      "difficulty": "medium",
+      "question": "After fork(), when is a copy-on-write shared page normally copied?",
+      "options": [
+        "When either process attempts to modify the shared page.",
+        "As soon as either process reads the page.",
+        "When the child is assigned a process ID.",
+        "Before fork() returns in every case."
+      ],
+      "correctIndex": 0,
+      "explanation": "CoW başlangıçta fiziksel sayfaları paylaştırır. Yazma girişimi oluşunca yeni frame ayrılır ve yalnızca gerekli sayfa kopyalanır. Böylece özellikle fork ardından exec kullanımında gereksiz kopyalama önlenir.",
+      "source": {
+        "file": "Week9(1).pdf",
+        "page": "4"
+      }
+    },
+    {
+      "id": 11,
+      "topic": "Week 10 · File descriptors",
+      "difficulty": "medium",
+      "question": "A read(fd, buffer, 100) call successfully returns 40 bytes. By how much does the current file offset advance?",
+      "options": [
+        "40 bytes",
+        "100 bytes",
+        "60 bytes",
+        "0 bytes"
+      ],
+      "correctIndex": 0,
+      "explanation": "read() en fazla count kadar veri ister ancak daha az okuyabilir. Offset istenen 100 değil, gerçekten okunan 40 byte kadar ilerler.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 12,
+      "topic": "Week 10 · Disk layout",
+      "difficulty": "medium",
+      "question": "Which structure stores filesystem-wide information such as the number of free blocks and the location of the inode table?",
+      "options": [
+        "Superblock",
+        "File descriptor",
+        "Data block",
+        "Directory entry"
+      ],
+      "correctIndex": 0,
+      "explanation": "Superblock tüm dosya sisteminin üst düzey metadata bilgilerini tutar. Inode tek dosyanın metadata'sını, directory entry ise isim-inode eşlemesini tutar.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 13,
+      "topic": "Week 10 · Inodes",
+      "difficulty": "medium",
+      "question": "Which information is normally stored in a directory entry rather than in a classic Unix inode?",
+      "options": [
+        "The file name",
+        "The file size",
+        "The file permissions",
+        "The data block pointers"
+      ],
+      "correctIndex": 0,
+      "explanation": "Inode dosyanın boyutunu, izinlerini ve block pointer'larını içerir. Dosya adı directory entry içinde inode numarasıyla eşleştirilir; bu ayrım hard link'leri mümkün kılar.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 14,
+      "topic": "Week 10 · Inode addressing",
+      "difficulty": "hard",
+      "question": "An inode has 12 direct pointers and a block size of 4 KiB. How much file data can it address using only direct pointers?",
+      "options": [
+        "48 KiB",
+        "12 KiB",
+        "4 MiB",
+        "192 KiB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Her direct pointer tek bir data block gösterir. 12 × 4 KiB = 48 KiB. Bu boyutu aşan dosyalarda indirect pointer kullanılabilir.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "2–3"
+      }
+    },
+    {
+      "id": 15,
+      "topic": "Week 10 · Indirect pointers",
+      "difficulty": "hard",
+      "question": "A 4 KiB indirect block stores 4-byte block pointers. How many pointers fit in that block?",
+      "options": [
+        "1024",
+        "4096",
+        "256",
+        "512"
+      ],
+      "correctIndex": 0,
+      "explanation": "4 KiB = 4096 byte. Her pointer 4 byte olduğundan 4096 / 4 = 1024 pointer sığar. Her pointer ayrıca bir data block gösterebilir.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 16,
+      "topic": "Week 10 · Directories",
+      "difficulty": "medium",
+      "question": "What is the main average-case lookup advantage of a hash-table directory over a flat-list directory?",
+      "options": [
+        "O(1) rather than O(n) lookup",
+        "O(n²) rather than O(n) lookup",
+        "No need to store filenames",
+        "Guaranteed zero hash collisions"
+      ],
+      "correctIndex": 0,
+      "explanation": "Flat-list directory dosya adlarını sırayla arar ve O(n) sürer. İyi dağılan hash table ortalama O(1) lookup sağlar, ancak collision yönetimi ve resize gerektirir.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 17,
+      "topic": "Week 10 · Directory entries",
+      "difficulty": "medium",
+      "question": "In a Unix-style directory, what does the entry '..' reference?",
+      "options": [
+        "The parent directory's inode",
+        "The current directory's inode",
+        "The most recently opened file",
+        "The superblock"
+      ],
+      "correctIndex": 0,
+      "explanation": "Tek nokta (.) mevcut dizinin inode'una, çift nokta (..) üst dizinin inode'una işaret eder. Root dizininde .. kendisini gösterir.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 18,
+      "topic": "Week 10 · Free-space bitmap",
+      "difficulty": "hard",
+      "question": "For a 1 TiB disk with 4 KiB blocks, how much space does a one-bit-per-block bitmap require?",
+      "options": [
+        "32 MiB",
+        "256 MiB",
+        "4 MiB",
+        "1 GiB"
+      ],
+      "correctIndex": 0,
+      "explanation": "Blok sayısı 2^40 / 2^12 = 2^28. Her blok 1 bit gerektirir: 2^28 / 8 = 2^25 byte = 32 MiB.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "4"
+      }
+    },
+    {
+      "id": 19,
+      "topic": "Week 10 · FFS",
+      "difficulty": "medium",
+      "question": "Why does FFS place related files and directories in the same cylinder group?",
+      "options": [
+        "To reduce mechanical disk seek time.",
+        "To eliminate all inodes.",
+        "To prevent every possible power failure.",
+        "To increase network bandwidth."
+      ],
+      "correctIndex": 0,
+      "explanation": "FFS ilişkili verileri diskte fiziksel olarak yakın tutar. HDD'nin okuma-yazma kafasının daha az hareket etmesi seek time'ı düşürür.",
+      "source": {
+        "file": "Week10.pdf",
+        "page": "4"
+      }
+    },
+    {
+      "id": 20,
+      "topic": "Week 11 · Crash consistency",
+      "difficulty": "medium",
+      "question": "A bitmap marks a new data block allocated, but a crash occurs before an inode references it. What inconsistency results?",
+      "options": [
+        "A lost block",
+        "A valid hard link",
+        "A page-table miss",
+        "A replicated block"
+      ],
+      "correctIndex": 0,
+      "explanation": "Bitmap bloğu dolu gösterirken hiçbir inode onu kullanmaz. Bu lost block, kullanılabilir disk kapasitesini boşa harcar; bitmap ile inode referansları tutarsızdır.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 21,
+      "topic": "Week 11 · fsck",
+      "difficulty": "medium",
+      "question": "Which task is appropriate for fsck after a crash?",
+      "options": [
+        "Cross-checking block allocation against inode references.",
+        "Verifying that every document contains factually correct text.",
+        "Increasing the disk's physical capacity.",
+        "Restoring every original filename reliably."
+      ],
+      "correctIndex": 0,
+      "explanation": "fsck dosya sisteminin yapısal tutarlılığını denetler: inode, link count ve bitmap kontrol edilir. Dosya içeriğinin mantıksal doğruluğunu veya kayıp verinin tamamını garanti edemez.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 22,
+      "topic": "Week 11 · Journaling",
+      "difficulty": "medium",
+      "question": "What is the defining principle of write-ahead logging?",
+      "options": [
+        "Record intended changes in a journal before applying them to their final locations.",
+        "Write all changes only to CPU registers.",
+        "Delete metadata before every write.",
+        "Scan every disk block before every read."
+      ],
+      "correctIndex": 0,
+      "explanation": "Journaling, planlanan değişiklikleri önce log alanına kaydeder. Böylece crash recovery sırasında tüm diski taramak yerine ilgili log kayıtlarından yararlanılır.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 23,
+      "topic": "Week 11 · Metadata journaling",
+      "difficulty": "medium",
+      "question": "Which data is recorded in metadata-only journaling?",
+      "options": [
+        "Inodes, allocation bitmaps and directory metadata",
+        "Every byte of every file plus all metadata",
+        "Only CPU scheduling information",
+        "Only the contents of user files"
+      ],
+      "correctIndex": 0,
+      "explanation": "Metadata-only journaling yapısal tutarlılığı korumaya odaklanır; dosya içeriği journal dışında yazılır. Bu nedenle en son dosya içeriğinin korunması tek başına garanti edilmez.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 24,
+      "topic": "Week 11 · Ordered journaling",
+      "difficulty": "medium",
+      "question": "In ordered journaling, what ordering helps prevent metadata from referring to unwritten data?",
+      "options": [
+        "Write file data before committing its associated metadata.",
+        "Commit metadata before writing any file data.",
+        "Discard all file data after every commit.",
+        "Write the journal only after unmounting."
+      ],
+      "correctIndex": 0,
+      "explanation": "Ordered journaling data block'ların metadata commit'inden önce uygun şekilde yazılmasını sağlar. Full data journaling gibi dosya verisini journal'a da kopyalamak zorunda değildir.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 25,
+      "topic": "Week 11 · CoW filesystem",
+      "difficulty": "medium",
+      "question": "Which action makes a new tree version visible in the copy-on-write filesystem design described in the notes?",
+      "options": [
+        "Atomically updating the root pointer after writing new blocks.",
+        "Overwriting the old data blocks in place first.",
+        "Deleting all old blocks before writing new data.",
+        "Disabling all filesystem metadata."
+      ],
+      "correctIndex": 0,
+      "explanation": "CoW güncellenen blokları yeni konumlara yazar. Parent ve üst seviye pointer'lar da güncellenir; son atomik root pointer değişimi yeni tutarlı sürümü görünür yapar.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "2–3"
+      }
+    },
+    {
+      "id": 26,
+      "topic": "Week 11 · Snapshots",
+      "difficulty": "medium",
+      "question": "Why can a CoW filesystem create snapshots efficiently?",
+      "options": [
+        "Older blocks can remain referenced by an older root pointer.",
+        "Every snapshot requires rewriting the whole disk.",
+        "All file data is kept only in volatile RAM.",
+        "The filesystem never uses pointers."
+      ],
+      "correctIndex": 0,
+      "explanation": "Eski bloklar hemen üzerine yazılmadığı için eski root ile önceki görünüm korunabilir. Snapshot böylece bütün veriyi yeniden kopyalamadan oluşturulabilir. Yeni yazılar ek alan ve write amplification oluşturabilir.",
+      "source": {
+        "file": "Week11.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 27,
+      "topic": "Week 12 · HDD latency",
+      "difficulty": "hard",
+      "question": "An HDD operation takes 6 ms of seek time, 3 ms of rotational latency and 1 ms of transfer time. What is the total?",
+      "options": [
+        "10 ms",
+        "9 ms",
+        "7 ms",
+        "18 ms"
+      ],
+      "correctIndex": 0,
+      "explanation": "Total access time = seek + rotational latency + transfer = 6 + 3 + 1 = 10 ms. Seek kafanın hareketi, rotational latency sektörün kafaya gelmesini beklemektir.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 28,
+      "topic": "Week 12 · SSD",
+      "difficulty": "medium",
+      "question": "Why is minimizing mechanical head movement less useful for SSDs than HDDs?",
+      "options": [
+        "SSDs have no mechanical moving head.",
+        "SSDs always access data sequentially.",
+        "SSDs have unlimited write endurance.",
+        "SSDs do not require storage controllers."
+      ],
+      "correctIndex": 0,
+      "explanation": "SSD flash bellek kullanır; hareketli kafa ve dönen platter yoktur. Bu yüzden seek optimizasyonunun faydası azalır, wear leveling ve request merging önem kazanır.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 29,
+      "topic": "Week 12 · SSTF",
+      "difficulty": "hard",
+      "question": "The disk head is at track 50, with pending requests at 10, 45, 65 and 90. Which request does SSTF choose next?",
+      "options": [
+        "45",
+        "10",
+        "65",
+        "90"
+      ],
+      "correctIndex": 0,
+      "explanation": "SSTF mevcut konuma en yakın isteği seçer. Mesafeler 40, 5, 15 ve 40 track'tir. En kısa mesafe 5 olduğu için 45 seçilir. Sürekli yakın istek gelirse uzak istek starvation yaşayabilir.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 30,
+      "topic": "Week 12 · SCAN / C-SCAN",
+      "difficulty": "medium",
+      "question": "How does C-SCAN differ from SCAN?",
+      "options": [
+        "C-SCAN services requests in one direction and returns without servicing requests.",
+        "C-SCAN always chooses the nearest track.",
+        "C-SCAN services requests exclusively in arrival order.",
+        "C-SCAN never moves the disk head."
+      ],
+      "correctIndex": 0,
+      "explanation": "SCAN uç noktada yön değiştirip geri dönüşte de hizmet verir. C-SCAN ise yalnızca bir yönde hizmet verir; dönüşte istekleri işlemeden başa gider ve daha dengeli bekleme süresi sağlar.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 31,
+      "topic": "Week 12 · RAID 0",
+      "difficulty": "hard",
+      "question": "Four 1 TB disks form a RAID 0 array. What are its usable capacity and disk-failure tolerance?",
+      "options": [
+        "4 TB and zero disk failures",
+        "2 TB and one disk failure",
+        "3 TB and one disk failure",
+        "2 TB and two disk failures"
+      ],
+      "correctIndex": 0,
+      "explanation": "RAID 0 striping yapıp bütün disk kapasitesinden yararlanır: 4 × 1 TB = 4 TB. Mirroring veya parity olmadığı için tek disk kaybı bile array'i kullanılmaz hale getirebilir.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 32,
+      "topic": "Week 12 · RAID 1",
+      "difficulty": "hard",
+      "question": "Two 2 TB disks form a conventional RAID 1 mirror. How much usable capacity is available?",
+      "options": [
+        "2 TB",
+        "4 TB",
+        "3 TB",
+        "1 TB"
+      ],
+      "correctIndex": 0,
+      "explanation": "RAID 1 aynı veriyi iki diskte saklar. Toplam fiziksel 4 TB'nin yarısı kopyaya ayrılır, kullanılabilir alan 2 TB'dir. Bir disk arızasında diğer kopyadan veri okunabilir.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 33,
+      "topic": "Week 12 · RAID 4 / 5",
+      "difficulty": "medium",
+      "question": "What change in RAID 5 addresses RAID 4's dedicated parity-disk bottleneck?",
+      "options": [
+        "Parity blocks are distributed among the disks.",
+        "All parity information is removed.",
+        "All disks become complete mirrors.",
+        "All writes go through a single dedicated parity disk."
+      ],
+      "correctIndex": 0,
+      "explanation": "RAID 4 sabit parity diski kullanır, her stripe güncellemesi burada yoğunlaşır. RAID 5 parity bloklarını diskler arasında dağıtarak bu tek disk darboğazını azaltır.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "2–3"
+      }
+    },
+    {
+      "id": 34,
+      "topic": "Week 12 · RAID 6",
+      "difficulty": "medium",
+      "question": "Which RAID level uses two independent parity blocks per stripe and tolerates two disk failures?",
+      "options": [
+        "RAID 6",
+        "RAID 5",
+        "RAID 0",
+        "RAID 4"
+      ],
+      "correctIndex": 0,
+      "explanation": "RAID 6 double parity kullanır, bu nedenle iki disk arızasını tolere edebilir. RAID 4/5 tek parity ile bir disk arızasına dayanır. İkinci parity daha fazla kapasite ve yazma maliyeti getirir.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 35,
+      "topic": "Week 12 · I/O stack",
+      "difficulty": "medium",
+      "question": "What is the primary purpose of the buffer cache?",
+      "options": [
+        "Keep recently accessed disk blocks in RAM to reduce physical disk I/O.",
+        "Translate virtual addresses into physical addresses.",
+        "Generate disk parity for every filesystem.",
+        "Replace all device drivers."
+      ],
+      "correctIndex": 0,
+      "explanation": "Buffer cache yakın zamanda kullanılan disk bloklarını RAM'de tutar. Tekrar erişimlerde daha yavaş disk işlemi gerekmez. Device driver ise genel komutları donanıma özgü işlemlere çevirir.",
+      "source": {
+        "file": "Week12.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 36,
+      "topic": "Week 13 · Partial failure",
+      "difficulty": "medium",
+      "question": "Which situation best illustrates a partial failure in a distributed system?",
+      "options": [
+        "One storage node fails while other nodes continue operating.",
+        "All processes on every machine stop simultaneously.",
+        "A single local variable changes value.",
+        "Every disk is replaced during scheduled maintenance."
+      ],
+      "correctIndex": 0,
+      "explanation": "Partial failure sistemin yalnızca bir bölümünün arızalanmasıdır. Diğer node'lar çalışabilir; bu nedenle dağıtık sistem hata tespiti ve recovery mekanizmalarına ihtiyaç duyar.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 37,
+      "topic": "Week 13 · NFS",
+      "difficulty": "medium",
+      "question": "Why can an early stateless NFS server recover relatively simply after reboot?",
+      "options": [
+        "Each request includes the context needed to process it.",
+        "The server permanently remembers every open descriptor in RAM.",
+        "Clients never send remote procedure calls.",
+        "The server stores no files on disk."
+      ],
+      "correctIndex": 0,
+      "explanation": "Stateless NFSv2/v3 sunucusu istemcinin açık dosya state'ini tutmaz. File handle, offset ve length gibi bilgiler istekle gelir; restart sonrası open state yeniden kurulmadan hizmet verilebilir.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 38,
+      "topic": "Week 13 · NFSv4",
+      "difficulty": "medium",
+      "question": "What is an advantage of the stateful NFSv4 design?",
+      "options": [
+        "Support for features such as file locking and delegations.",
+        "No need for network communication.",
+        "Crash recovery never requires state reconciliation.",
+        "Every request must repeat all open-file context."
+      ],
+      "correctIndex": 0,
+      "explanation": "NFSv4 sunucu tarafında open state tutarak locking ve delegation gibi özellikler sunar. Bu state crash sonrası istemcilerle yeniden uzlaştırılmalıdır.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 39,
+      "topic": "Week 13 · Caching",
+      "difficulty": "medium",
+      "question": "What happens under NFS close-to-open consistency?",
+      "options": [
+        "Modified data is flushed on close, and the cache is checked when a file is opened.",
+        "Every cache is permanently valid after the first read.",
+        "Clients never cache file attributes.",
+        "All writes are instantly visible to every client in every circumstance."
+      ],
+      "correctIndex": 0,
+      "explanation": "Close-to-open modelinde close sırasında değişiklikler server'a iletilir; open sırasında cache tazeliği kontrol edilir. Bu, tüm eşzamanlı erişimler için strict strong consistency anlamına gelmez.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 40,
+      "topic": "Week 13 · GFS / HDFS architecture",
+      "difficulty": "medium",
+      "question": "Which responsibility belongs to the HDFS NameNode rather than the DataNodes?",
+      "options": [
+        "Maintain file metadata and block locations.",
+        "Store and serve all user data blocks directly.",
+        "Perform mechanical disk scheduling for every client.",
+        "Render users' file contents."
+      ],
+      "correctIndex": 0,
+      "explanation": "NameNode directory yapısı, file-to-block mapping ve block location gibi metadata'yı yönetir. DataNode'lar gerçek veriyi saklar ve istemciyle veri transferi yapar; master tüm data traffic'i üstlenmez.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 41,
+      "topic": "Week 13 · Replication",
+      "difficulty": "hard",
+      "question": "Why do GFS/HDFS use large chunks and replicate them across workers?",
+      "options": [
+        "To reduce metadata overhead and improve fault tolerance.",
+        "To require more master lookups for each byte.",
+        "To eliminate every network partition.",
+        "To optimize all random tiny writes."
+      ],
+      "correctIndex": 0,
+      "explanation": "Büyük chunk sayıca daha az metadata kaydı gerektirir. Bir chunk'ın farklı worker ve rack'lerde kopyalanması node veya rack arızasına karşı dayanıklılık sağlar; küçük rastgele yazılar bu tasarımda pahalı olabilir.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 42,
+      "topic": "Week 13 · CAP",
+      "difficulty": "medium",
+      "question": "During a network partition, what trade-off is described by the CAP theorem?",
+      "options": [
+        "Consistency versus availability",
+        "Disk capacity versus block size",
+        "CPU frequency versus RAM size",
+        "Encryption versus authentication"
+      ],
+      "correctIndex": 0,
+      "explanation": "Partition sırasında node'lar birbirine erişemeyebilir. Sistem ya güncel veriyi garanti etmek için bazı istekleri reddeder (CP) ya da yanıt vermeye devam edip eski veri sunabilir (AP). Eventual consistency, yeni yazılar durduğunda kopyaların yakınsamasını hedefler.",
+      "source": {
+        "file": "Week13.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 43,
+      "topic": "Week 14 · CIA triad",
+      "difficulty": "medium",
+      "question": "Preventing unauthorized modification of a file primarily protects which security goal?",
+      "options": [
+        "Integrity",
+        "Confidentiality",
+        "Availability",
+        "Replication"
+      ],
+      "correctIndex": 0,
+      "explanation": "Integrity verinin yetkisiz değiştirilmesini önler. Confidentiality yetkisiz okumayı veya ifşayı, Availability ise yetkili kullanıcının gerektiğinde erişebilmesini hedefler.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 44,
+      "topic": "Week 14 · Dual mode",
+      "difficulty": "medium",
+      "question": "Why are privileged instructions restricted to kernel mode?",
+      "options": [
+        "To prevent untrusted applications from directly controlling protected hardware resources.",
+        "To make all application memory public.",
+        "To ensure applications can bypass OS permissions.",
+        "To eliminate the need for system calls."
+      ],
+      "correctIndex": 0,
+      "explanation": "User mode sınırlı yetkiyle çalışır. Kernel mode donanıma ve ayrıcalıklı komutlara erişebilir. Böylece OS korunan kaynaklara erişimi denetleyen reference monitor olabilir.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 45,
+      "topic": "Week 14 · System calls",
+      "difficulty": "medium",
+      "question": "What should a kernel verify when handling a system call from user space?",
+      "options": [
+        "Pointer validity, required permissions and argument correctness.",
+        "Only the application's display name.",
+        "Only the requested operation's execution time.",
+        "Nothing, because callers are always trusted."
+      ],
+      "correctIndex": 0,
+      "explanation": "System call güvenlik sınırıdır. Kernel kullanıcıdan gelen pointer'ın geçerli bölgede olduğunu, izinleri ve argümanların uygunluğunu doğrulamalıdır. User program'a koşulsuz güvenilmez.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "1"
+      }
+    },
+    {
+      "id": 46,
+      "topic": "Week 14 · DAC / MAC",
+      "difficulty": "medium",
+      "question": "Which access-control model enforces a centrally defined policy that ordinary users cannot override?",
+      "options": [
+        "Mandatory Access Control (MAC)",
+        "Discretionary Access Control (DAC)",
+        "First-In-First-Out (FIFO)",
+        "Copy-on-Write (CoW)"
+      ],
+      "correctIndex": 0,
+      "explanation": "MAC sistemin belirlediği zorunlu güvenlik politikasını uygular. DAC'de ise dosya sahibi izinleri belirleyebilir. MAC'deki etiketler ve kurallar kullanıcının keyfi değişikliklerini sınırlar.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 47,
+      "topic": "Week 14 · Buffer overflow",
+      "difficulty": "medium",
+      "question": "Which programming practice helps prevent buffer overflows?",
+      "options": [
+        "Validate lengths and use bounds-checked memory operations.",
+        "Disable all memory protection.",
+        "Assume that every input fits the allocated buffer.",
+        "Increase user privileges."
+      ],
+      "correctIndex": 0,
+      "explanation": "Buffer overflow, ayrılmış buffer sınırının dışına yazılmasıdır. Girdi uzunluğunu doğrulamak ve bounds checking kullanmak komşu bellek bölgelerinin bozulmasını önlemeye yardımcı olur.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 48,
+      "topic": "Week 14 · TOCTOU",
+      "difficulty": "medium",
+      "question": "What is the defining property of a TOCTOU race condition?",
+      "options": [
+        "A resource can change between validation and actual use.",
+        "A resource is validated and used as one indivisible operation.",
+        "Every memory access produces a page fault.",
+        "A file is copied only after a permitted write."
+      ],
+      "correctIndex": 0,
+      "explanation": "Time-of-check to time-of-use, kontrol ile kullanım arasındaki sürede kaynak durumunun değişmesidir. Güvenli tasarım bu iki adım arasındaki yarış penceresini ortadan kaldırmaya veya azaltmaya çalışır.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "2"
+      }
+    },
+    {
+      "id": 49,
+      "topic": "Week 14 · ASLR / DEP",
+      "difficulty": "medium",
+      "question": "Which mitigation marks data memory as non-executable?",
+      "options": [
+        "DEP / NX bit",
+        "ASLR",
+        "RAID 1",
+        "DAC"
+      ],
+      "correctIndex": 0,
+      "explanation": "DEP / NX, stack ve heap gibi veri bölgelerinden komut yürütülmesini engellemeyi hedefler. ASLR ise bellek adreslerini rastgeleleştirerek tahmin edilebilirliği azaltır; ikisi farklı koruma katmanlarıdır.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "3"
+      }
+    },
+    {
+      "id": 50,
+      "topic": "Week 14 · Stack canaries",
+      "difficulty": "medium",
+      "question": "What is the intended purpose of a stack canary?",
+      "options": [
+        "Detect corruption of a protected stack region before a function returns.",
+        "Increase the usable size of every buffer.",
+        "Randomize the network address of a process.",
+        "Prevent all forms of race conditions."
+      ],
+      "correctIndex": 0,
+      "explanation": "Stack canary, fonksiyon dönüşünden önce kontrol edilen özel bir değerdir. Değişiklik tespit edilirse süreç sonlandırılabilir. Bu, belirli stack corruption durumlarını tespit eder; tüm güvenlik açıklarını önleyen tek başına yeterli bir çözüm değildir.",
+      "source": {
+        "file": "Week14.pdf",
+        "page": "3"
+      }
+    }
+  ]
+}

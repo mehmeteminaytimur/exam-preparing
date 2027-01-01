@@ -1,0 +1,15 @@
+import test from 'node:test';
+import assert from 'node:assert/strict';
+import fs from 'node:fs';
+import {parseBank,validateBank,readBankFile,BankError} from '../js/json-validator.js';
+const template=JSON.parse(fs.readFileSync(new URL('../examples/template.json',import.meta.url),'utf8'));
+const bank=()=>structuredClone(template);
+const rejects=(mutate,match)=>{const b=bank();mutate(b);assert.throws(()=>parseBank(JSON.stringify(b)),match)};
+test('example banks validate and retain correct sizes',()=>{for(const [file,count] of [['template.json',1],['operating-systems.json',50],['islam-mezhepleri.json',100]])assert.equal(parseBank(fs.readFileSync(new URL('../examples/'+file,import.meta.url),'utf8')).questions.length,count)});
+test('malformed JSON is never repaired',()=>{for(const raw of ['','{} trailing','{"a":1,}','// hi\n{}','```json\n{}\n```','{a:1}','{"a": NaN}'])assert.throws(()=>parseBank(raw),BankError)});
+test('duplicate keys, including escaped aliases, rejected',()=>{const raw=JSON.stringify(bank());assert.throws(()=>parseBank(raw.replace('"schemaVersion":1','"schemaVersion":1,"schemaVersion":1')),/Tekrarlanan JSON anahtarı/);assert.throws(()=>parseBank(raw.replace('"schemaVersion":1','"schemaVersion":1,"schemaVersi\\u006fn":1')),/Tekrarlanan JSON anahtarı/)});
+test('required and unknown fields refused everywhere',()=>{rejects(b=>delete b.course.name,/Zorunlu/);rejects(b=>b.foo=1,/Bilinmeyen/);rejects(b=>b.questions[0].foo=1,/Bilinmeyen/);rejects(b=>b.questions[0].source={file:'x',page:1,other:1},/Bilinmeyen/)});
+test('data types, enum and index are exact',()=>{rejects(b=>b.schemaVersion="1",/schemaVersion/);rejects(b=>b.questions[0].id="1",/id/);rejects(b=>b.questions[0].correctIndex="2",/correctIndex/);rejects(b=>b.questions[0].correctIndex=4,/correctIndex/);rejects(b=>b.questions[0].difficulty="normal",/difficulty/);rejects(b=>b.course.language='Türkçe',/language/)});
+test('duplicate IDs, duplicate options, empty strings, count rejected',()=>{rejects(b=>b.questions.push(structuredClone(b.questions[0])),/Tekrarlanan soru ID/);rejects(b=>b.questions[0].options[1]=' 5 ',/birbirinden farklı/);rejects(b=>b.questions[0].question='  ',/Boş olmayan/);rejects(b=>b.questions=[],/1–2000/);rejects(b=>b.questions[0].options.pop(),/Tam 4/);rejects(b=>b.questions[0].source={file:'x',page:'9-2'},/sayfa/)});
+test('valid range, source null and literal markup accepted as text',()=>{const b=bank();b.questions[0].source={file:'Week.pdf',page:'2–3'};b.questions[0].question='<img src=x onerror=alert(1)>';assert.deepEqual(validateBank(b),b)});
+test('file reader rejects wrong extension, malformed UTF-8 and oversized',async()=>{await assert.rejects(readBankFile({name:'bank.txt',size:1}),/yalnızca/i);await assert.rejects(readBankFile({name:'bank.json',size:6*1024*1024}),/5 MiB/);await assert.rejects(readBankFile({name:'bank.json',size:1,arrayBuffer:async()=>Uint8Array.of(255).buffer}),/UTF-8/);const text=JSON.stringify(bank());assert.equal((await readBankFile({name:'bank.json',size:text.length,arrayBuffer:async()=>new TextEncoder().encode(text).buffer})).bank.questions.length,1)});
