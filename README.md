@@ -1,4 +1,4 @@
-🇬🇧 English | 🇹🇷 Türkçe
+[🇬🇧 English](./README.md) | [🇹🇷 Türkçe](./README.tr.md)
 
 # Exam Preparation
 
