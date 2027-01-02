@@ -155,7 +155,7 @@ ES Modules kullanıldığı için uygulamanın HTTP veya HTTPS üzerinden çalı
 
 Herhangi bir build işlemi gerekmez.
 
-## 🧪 Testler
+##  Testler
 
 Otomatik testleri çalıştırmak için Node.js 20 veya üzeri gereklidir.
 
@@ -165,7 +165,7 @@ npm test
 
 IndexedDB tarayıcı testi için uygulamayı HTTP üzerinden çalıştırdıktan sonra `tests/browser-smoke.html` sayfasını açabilirsiniz.
 
-## 🗺️ Gelecek Planları
+##  Gelecek Planları
 
 - [ ] Firebase Authentication entegrasyonu
 - [ ] Google ile giriş
@@ -175,13 +175,13 @@ IndexedDB tarayıcı testi için uygulamayı HTTP üzerinden çalıştırdıktan
 - [ ] Kullanıcılar arasında ders ve soru bankası paylaşımı
 - [ ] Bulut tabanlı sınav geçmişi
 
-## 🤝 Katkıda Bulunma
+##  Katkıda Bulunma
 
 Hata bildirimleri, özellik önerileri ve geliştirme katkıları memnuniyetle karşılanır.
 
 Önerilerinizi GitHub Issues üzerinden paylaşabilir veya Pull Request oluşturarak projeye katkıda bulunabilirsiniz.
 
-## ⭐ Destek
+##  Destek
 
 Projeyi faydalı bulduysanız GitHub üzerinden yıldız vererek destekleyebilirsiniz.
 
