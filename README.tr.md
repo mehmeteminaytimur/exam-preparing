@@ -1,6 +1,6 @@
 [🇬🇧 English](README.md) | [🇹🇷 Türkçe](README.tr.md)
 
-# 🎓 Exam Preparation
+# Sınava Hazırlık
 
 Yapay zekâ destekli, kişiselleştirilebilir ve yeniden kullanılabilir bir sınav hazırlık platformu.
 
@@ -8,17 +8,17 @@ Ders materyallerinizden herhangi bir yapay zekâ aracını kullanarak soru banka
 
 **Kullanıcı hesabı, sunucu, API anahtarı veya kurulum gerektirmez.**
 
-## 🚀 Canlı Uygulama
+##  Canlı Uygulama
 
 [Uygulamayı kullanmaya başla](GITHUB_PAGES_URL)
 
-## 🎯 Projenin Amacı
+##  Projenin Amacı
 
 Öğrencilerin herhangi bir derse veya sınava yönelik kendi soru bankalarını oluşturabilmelerini ve tek bir platform üzerinden çalışmalarını sağlamaktır.
 
 Her kullanıcı kendi derslerini, soru bankalarını ve sınav geçmişini bağımsız olarak yönetebilir.
 
-## ✨ Özellikler
+##  Özellikler
 
 - Birden fazla ders oluşturma ve yönetme
 - JSON formatında soru bankası içe ve dışa aktarma
@@ -36,7 +36,7 @@ Her kullanıcı kendi derslerini, soru bankalarını ve sınav geçmişini bağ�
 - Mobil cihazlarla uyumlu arayüz
 - Yapay zekâ için hazır soru üretme promptu
 
-## 📚 Nasıl Kullanılır?
+##  Nasıl Kullanılır?
 
 1. Canlı uygulamayı açın.
 2. **AI soru üretme promptu** seçeneğini kullanarak hazır promptu alın.
@@ -48,7 +48,7 @@ Her kullanıcı kendi derslerini, soru bankalarını ve sınav geçmişini bağ�
 
 Uygulamayı kullanmak için programlama bilgisine sahip olmanız gerekmez.
 
-## 🤖 Yapay Zekâ Entegrasyonu
+##  Yapay Zekâ Entegrasyonu
 
 Uygulama herhangi bir yapay zekâ sağlayıcısına bağımlı değildir.
 
@@ -58,7 +58,7 @@ Soru bankalarınızı istediğiniz yapay zekâ aracında oluşturabilirsiniz. Te
 - [Örnek JSON dosyası](examples/template.json)
 - [JSON şeması](schemas/question-bank.schema.json)
 
-## 🛡️ JSON Doğrulama Sistemi
+##  JSON Doğrulama Sistemi
 
 Veri bütünlüğünü korumak amacıyla tüm soru bankaları içe aktarılmadan önce doğrulanır.
 
@@ -93,7 +93,7 @@ Dersler, soru bankaları ve sınav ilerlemeleri tarayıcının IndexedDB veritab
 
 JSON dışa aktarma işlemi sınav geçmişini ve aktif oturumları içermez.
 
-## 📦 Örnek Soru Bankaları
+##  Örnek Soru Bankaları
 
 Uygulamayı denemek için hazır soru bankalarını kullanabilirsiniz.
 
