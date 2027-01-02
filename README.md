@@ -1,3 +1,5 @@
+🇬🇧 English | 🇹🇷 Türkçe
+
 # Exam Preparation
 
 A reusable, AI-independent quiz platform for exam preparation. Generate question banks from lecture materials with any AI assistant, import validated JSON, and study without changing the application code.
